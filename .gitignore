@@ -1,0 +1,38 @@
+# Secrets and local credentials
+.env
+.env.*
+!.env.example
+*api_key*
+*secret*
+*.pem
+*.key
+.aws/
+.codex/
+.agents/
+
+# Dependencies, caches and environments
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+matplotlib_cache/
+.cache/
+solar-pro4-tokenizer.json
+
+# Temporary and editor files
+~$*
+*.tmp
+*.temp
+*.bak
+.DS_Store
+Thumbs.db
+*.zip
+
+# Redundant rendering assets and historical rerun copies
+page_previews/
+reproduction/
+final_reproduction/
+reexecution/
