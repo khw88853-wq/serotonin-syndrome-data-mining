@@ -1,0 +1,54 @@
+{
+  "run_time_utc": "2026-11-04T04:39:46.163282+00:00",
+  "python_version": "3.14.7",
+  "matplotlib_version": "3.11.2",
+  "disease_start": "MESH:D020230",
+  "unique_chemicals": 52,
+  "exclusive_evidence_class_counts": {
+    "marker/mechanism만": 46,
+    "therapeutic만": 5,
+    "두 분류 모두": 1
+  },
+  "gene_counts": {
+    "Sertraline": 109,
+    "Tramadol": 9,
+    "Dextromethorphan": 15
+  },
+  "common_genes": [
+    "CYP2D6"
+  ],
+  "reference_counts": {
+    "Sertraline": 6,
+    "Tramadol": 3,
+    "Dextromethorphan": 1
+  },
+  "csv_data_rows": {
+    "endpoint_chemicals.csv": 52,
+    "evidence_classification.csv": 3,
+    "target_drug_disease_evidence.csv": 3,
+    "indirect_mechanism_candidates.csv": 133,
+    "chemical_first_endpoint_comparison.csv": 3,
+    "reactome_reference_proteins.csv": 3,
+    "target_reactome_overlap.csv": 2,
+    "input_manifest.csv": 19
+  },
+  "protected_input_file_count": 19,
+  "all_input_sha256_unchanged": true,
+  "existing_chemical_first_sets_match": true,
+  "all_checks_passed": true,
+  "curated_gene_disease_zero_status": "사용자가 CTD 화면에서 0개로 확인했다고 보고; 이 CSV로 재검증하지 않음",
+  "direct_gene_disease_list_generated": false,
+  "independent_biological_validation": false,
+  "output_sha256": {
+    "endpoint_chemicals.csv": "ee4f1f9769b5f7eb68ef306314aa003d1cd85b9b15a4679de2a36475e9960e6d",
+    "evidence_classification.csv": "d463e97d7a40b1515d82f9363c9b686b74dfcf91c7c538d3fa973490d3ae5757",
+    "target_drug_disease_evidence.csv": "f8777ba7f63fc7d752a487f516ffa85dd99b9be8bdd2483f08af01ba88c5e276",
+    "indirect_mechanism_candidates.csv": "af3a93b562a9b3616a8ea12c6d644db206f7cf2f09fa4c1be611ad871c50ae12",
+    "chemical_first_endpoint_comparison.csv": "7e574874d498e83f3d78ccf722afa249646d7809c3134d32d928485964ab9dd8",
+    "reactome_reference_proteins.csv": "77456fa55624684d0c021adb43fe13b4216aa6f10f4b9562c1a0c07336ea22ec",
+    "target_reactome_overlap.csv": "a0be0fc0815f05a2bfc85936e14f5f27ee44f5b1b13df1c6123f749d77b0df7f",
+    "input_manifest.csv": "b935fe2d86b793fcbf26d8d844da01b0aba5551ec2d10676e166a247a21a6b64",
+    "drug_gene_counts.png": "e85c4a5429f60e4d3a8c4d99fe062a96f5a382cced51bb4d56e441f75ab179a7",
+    "disease_evidence_counts.png": "4a39698ef55176b4394ca7d35f6d5dbed60457b56e61c05c7d9cfb88d499a2a6"
+  }
+}

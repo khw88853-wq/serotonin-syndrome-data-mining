@@ -1,0 +1,11 @@
+{
+  "renderer": "PyMuPDF original-PDF figure replacement; ReportLab supplement; pypdf concatenation",
+  "pdf_pages": {
+    "main_report_solar_preserved_english_figure": 16,
+    "supplementary_analysis_codex": 3,
+    "submission_main_and_codex_supplement": 19
+  },
+  "combined_within_20_pages": true,
+  "docx_rendered_in_word": false,
+  "note": "When fallback is used, DOCX body XML is validated but Word-specific pagination is not independently rendered."
+}

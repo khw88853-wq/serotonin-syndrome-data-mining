@@ -1,0 +1,54 @@
+{
+  "run_time_utc": "2026-11-04T04:19:35.036733+00:00",
+  "python_version": "3.14.7",
+  "matplotlib_version": "3.11.2",
+  "expected_unique_gene_counts": {
+    "Sertraline": 109,
+    "Tramadol": 9,
+    "Dextromethorphan": 15
+  },
+  "observed_unique_gene_counts": {
+    "Sertraline": 109,
+    "Tramadol": 9,
+    "Dextromethorphan": 15
+  },
+  "selected_ctd_row_counts": {
+    "Sertraline": 143,
+    "Tramadol": 21,
+    "Dextromethorphan": 59
+  },
+  "three_drug_shared_genes": [
+    "CYP2D6"
+  ],
+  "reactome_representative_genes": [
+    "ALDH2",
+    "MAOA",
+    "SLC6A4"
+  ],
+  "csv_data_row_counts": {
+    "drug_genes.csv": 133,
+    "drug_gene_evidence.csv": 223,
+    "drug_summary.csv": 3,
+    "pairwise_shared_genes.csv": 8,
+    "three_drug_shared_genes.csv": 1,
+    "reactome_proteins.csv": 3,
+    "reactome_shared_genes.csv": 2,
+    "overlap_summary.csv": 7,
+    "source_manifest.csv": 4
+  },
+  "input_hashes_unchanged": true,
+  "checks_passed": true,
+  "output_sha256": {
+    "reactome_proteins.csv": "be8af921ddf2cb8fe68ee07d5aa35943d48bfda1e58f82bd68aeb237abe5b396",
+    "drug_genes.csv": "ae3803491333e7d34117264c0fe417f03dbf87d8473f73540e37a04253eff49a",
+    "pairwise_shared_genes.csv": "906a7c157e21b04a5f141f91a45984126ffd960b17b14b7d7231201f3a8f967f",
+    "overlap_summary.csv": "8312144a2cb6d262af08caffe95f45090f730886bfc7836496058e055f83de9b",
+    "source_manifest.csv": "234575e58ba1eb3aa7fa2f15378444764b286977962f60c364efd19ff7869398",
+    "drug_summary.csv": "69e41feb99738bf9d7fb03273b1eb609720c0639b25513c43ec3ea2054c6685d",
+    "gene_counts.png": "fc87ea6a7416240510d11705ccfdb23865ce7be81b4ba87b1d9bfb112ca439c6",
+    "common_gene_counts.png": "385e8e5accd92ef17b1ccdbdce70f4aae407b8ecab0554d210e9037b8f6c5a1c",
+    "drug_gene_evidence.csv": "3bacf5c2e7c326b625c86eb3cdebd2b6253749b9e0c5af8fcb59566198cb6bab",
+    "three_drug_shared_genes.csv": "678f9c6e0e535b1aadf3e96615c60cdc1925a8363ab860872fa8a61956c56b7f",
+    "reactome_shared_genes.csv": "7a8535dbd48c0699c381b1aaaaf019b11f3fbc0cd6c809f7c66410ee158cea06"
+  }
+}

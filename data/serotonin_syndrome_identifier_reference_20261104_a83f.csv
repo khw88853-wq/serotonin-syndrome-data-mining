@@ -1,0 +1,2 @@
+disease_name,mesh_id,medgen_uid,umls_cui,mondo_id,source_databases,mesh_source_url,medgen_source_url,retrieved_on,retrieval_method,evidence_type,notes
+Serotonin syndrome,D020230,152119,C0699828,MONDO:0018546,MeSH;MedGen,https://meshb.nlm.nih.gov/record/ui?ui=D020230,https://www.ncbi.nlm.nih.gov/medgen/152119,2026-11-04,official_web_record_via_web_tool,disease_identifier_cross_reference,Identifier reference only; no gene-disease association rows obtained; CTD and Monarch access failures do not establish absence of associations

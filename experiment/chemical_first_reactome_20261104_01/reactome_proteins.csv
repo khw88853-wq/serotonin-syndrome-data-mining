@@ -1,0 +1,4 @@
+﻿uniprot_id,gene_symbol,gene_name_strings,molecule_type,database_name,source_file,download_url_record,pathway_id_verified_in_json
+P05091,ALDH2,ALDH2|ALDM,Protein,UniProt,data/referenceEntities.json,https://reactome.org/ContentService/data/participants/R-HSA-380615/referenceEntities,False
+P21397,MAOA,MAOA,Protein,UniProt,data/referenceEntities.json,https://reactome.org/ContentService/data/participants/R-HSA-380615/referenceEntities,False
+P31645,SLC6A4,SLC6A4|HTT|SERT,Protein,UniProt,data/referenceEntities.json,https://reactome.org/ContentService/data/participants/R-HSA-380615/referenceEntities,False

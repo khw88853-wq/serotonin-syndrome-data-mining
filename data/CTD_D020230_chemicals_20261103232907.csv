@@ -1,0 +1,53 @@
+Chemical Name,Chemical ID,CAS RN,Disease Name,Disease ID,Direct Evidence,Inference Network,Inference Score,Reference Count
+5-(2-aminopropyl)indole,C583009,,Serotonin Syndrome,MESH:D020230,marker/mechanism,,,1
+5-Hydroxytryptophan,D006916,56-69-9,Serotonin Syndrome,MESH:D020230,marker/mechanism,,,1
+Amantadine,D000547,768-94-5,Serotonin Syndrome,MESH:D020230,marker/mechanism,,,1
+Amitriptyline,D000639,50-48-6,Serotonin Syndrome,MESH:D020230,marker/mechanism,,,2
+Bromocriptine,D001971,25614-03-3,Serotonin Syndrome,MESH:D020230,marker/mechanism,,,1
+Buspirone,D002065,36505-84-7,Serotonin Syndrome,MESH:D020230,marker/mechanism,,,2
+Carbidopa,D002230,38821-49-7,Serotonin Syndrome,MESH:D020230,marker/mechanism,,,1
+"carbidopa, levodopa drug combination",C009265,,Serotonin Syndrome,MESH:D020230,marker/mechanism,,,1
+Ciprofloxacin,D002939,85721-33-1,Serotonin Syndrome,MESH:D020230,marker/mechanism,,,1
+Citalopram,D015283,59729-33-8,Serotonin Syndrome,MESH:D020230,marker/mechanism,,,8
+Clomipramine,D002997,303-49-1,Serotonin Syndrome,MESH:D020230,marker/mechanism,,,5
+Cyclosporine,D016572,59865-13-3,Serotonin Syndrome,MESH:D020230,marker/mechanism,,,1
+Dextromethorphan,D003915,125-71-3,Serotonin Syndrome,MESH:D020230,marker/mechanism,,,1
+Dihydroergotamine,D004087,511-12-6,Serotonin Syndrome,MESH:D020230,marker/mechanism,,,1
+Fentanyl,D005283,437-38-7,Serotonin Syndrome,MESH:D020230,marker/mechanism,,,1
+Fluconazole,D015725,86386-73-4,Serotonin Syndrome,MESH:D020230,marker/mechanism,,,1
+Fluoxetine,D005473,54910-89-3,Serotonin Syndrome,MESH:D020230,marker/mechanism,,,9
+Fluvoxamine,D016666,54739-18-3,Serotonin Syndrome,MESH:D020230,marker/mechanism,,,2
+Imipramine,D007099,50-49-7,Serotonin Syndrome,MESH:D020230,marker/mechanism,,,1
+indopan,C015293,299-26-3,Serotonin Syndrome,MESH:D020230,marker/mechanism,,,1
+Isocarboxazid,D007520,59-63-2,Serotonin Syndrome,MESH:D020230,marker/mechanism,,,3
+Levodopa,D007980,,Serotonin Syndrome,MESH:D020230,marker/mechanism,,,1
+Linezolid,D000069349,,Serotonin Syndrome,MESH:D020230,marker/mechanism,,,2
+Lithium,D008094,7439-93-2,Serotonin Syndrome,MESH:D020230,marker/mechanism,,,6
+Lithium Carbonate,D016651,554-13-2,Serotonin Syndrome,MESH:D020230,marker/mechanism,,,1
+McN 5652,C058079,,Serotonin Syndrome,MESH:D020230,marker/mechanism,,,1
+Meperidine,D008614,57-42-1,Serotonin Syndrome,MESH:D020230,marker/mechanism,,,1
+Methadone,D008691,76-99-3,Serotonin Syndrome,MESH:D020230,marker/mechanism,,,2
+Methylphenidate,D008774,113-45-1,Serotonin Syndrome,MESH:D020230,marker/mechanism,,,2
+Metoclopramide,D008787,364-62-5,Serotonin Syndrome,MESH:D020230,marker/mechanism,,,1
+Moclobemide,D020912,71320-77-9,Serotonin Syndrome,MESH:D020230,marker/mechanism,,,5
+Monoamine Oxidase Inhibitors,D008996,,Serotonin Syndrome,MESH:D020230,marker/mechanism,,,1
+nefazodone,C051752,83366-66-9,Serotonin Syndrome,MESH:D020230,marker/mechanism,,,1
+"N-Methyl-3,4-methylenedioxyamphetamine",D018817,42542-10-9,Serotonin Syndrome,MESH:D020230,marker/mechanism,,,3
+Nyquil,C045626,,Serotonin Syndrome,MESH:D020230,marker/mechanism,,,1
+Paroxetine,D017374,61869-08-7,Serotonin Syndrome,MESH:D020230,marker/mechanism,,,8
+Phenelzine,D010624,51-71-8,Serotonin Syndrome,MESH:D020230,marker/mechanism,,,4
+Plant Extracts,D010936,,Serotonin Syndrome,MESH:D020230,marker/mechanism,,,1
+Selective Serotonin Reuptake Inhibitors,D017367,,Serotonin Syndrome,MESH:D020230,marker/mechanism,,,1
+Serotonin,D012701,50-67-9,Serotonin Syndrome,MESH:D020230,marker/mechanism,,,1
+Sertraline,D020280,79617-96-2,Serotonin Syndrome,MESH:D020230,marker/mechanism,,,6
+Sumatriptan,D018170,103628-46-2,Serotonin Syndrome,MESH:D020230,marker/mechanism,,,1
+Tramadol,D014147,27203-92-5,Serotonin Syndrome,MESH:D020230,marker/mechanism,,,3
+Tranylcypromine,D014191,155-09-9,Serotonin Syndrome,MESH:D020230,marker/mechanism,,,1
+Trazodone,D014196,19794-93-5,Serotonin Syndrome,MESH:D020230,marker/mechanism,,,4
+Venlafaxine Hydrochloride,D000069470,,Serotonin Syndrome,MESH:D020230,marker/mechanism,,,10
+Methysergide,D008784,361-37-5,Serotonin Syndrome,MESH:D020230,marker/mechanism|therapeutic,,,2
+Chlorpromazine,D002746,50-53-3,Serotonin Syndrome,MESH:D020230,therapeutic,,,1
+Cyproheptadine,D003533,129-03-3,Serotonin Syndrome,MESH:D020230,therapeutic,,,3
+Diazepam,D003975,439-14-5,Serotonin Syndrome,MESH:D020230,therapeutic,,,1
+Midazolam,D008874,59467-70-8,Serotonin Syndrome,MESH:D020230,therapeutic,,,1
+Propranolol,D011433,525-66-6,Serotonin Syndrome,MESH:D020230,therapeutic,,,1

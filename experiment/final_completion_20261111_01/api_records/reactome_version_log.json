@@ -1,0 +1,14 @@
+{
+  "url": "https://reactome.org/ContentService/data/database/version",
+  "started_utc": "2026-11-11T03:47:57.766322+00:00",
+  "authentication": "none",
+  "database_version": null,
+  "status": "request_or_parse_failure",
+  "http_status": null,
+  "error_type": "URLError",
+  "error": "<urlopen error [WinError 10013] 액세스 권한에 의해 숨겨진 소켓에 액세스를 시도했습니다>",
+  "raw_response": null,
+  "sha256": null,
+  "response_bytes": null,
+  "finished_utc": "2026-11-11T03:47:57.834875+00:00"
+}

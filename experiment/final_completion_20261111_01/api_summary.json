@@ -1,0 +1,49 @@
+{
+  "Reactome": {
+    "version_query": {
+      "url": "https://reactome.org/ContentService/data/database/version",
+      "started_utc": "2026-11-11T03:47:57.766322+00:00",
+      "authentication": "none",
+      "database_version": null,
+      "status": "request_or_parse_failure",
+      "http_status": null,
+      "error_type": "URLError",
+      "error": "<urlopen error [WinError 10013] 액세스 권한에 의해 숨겨진 소켓에 액세스를 시도했습니다>",
+      "raw_response": null,
+      "sha256": null,
+      "response_bytes": null,
+      "finished_utc": "2026-11-11T03:47:57.834875+00:00"
+    },
+    "pathway_query": "not_attempted_after_failure",
+    "participant_query": "not_attempted_after_failure"
+  },
+  "STRING": {
+    "version_query": {
+      "url": "https://string-db.org/api/json/version",
+      "started_utc": "2026-11-11T03:47:57.835544+00:00",
+      "authentication": "none",
+      "database_version": null,
+      "status": "request_or_parse_failure",
+      "http_status": null,
+      "error_type": "URLError",
+      "error": "<urlopen error [WinError 10013] 액세스 권한에 의해 숨겨진 소켓에 액세스를 시도했습니다>",
+      "raw_response": null,
+      "sha256": null,
+      "response_bytes": null,
+      "finished_utc": "2026-11-11T03:47:57.930462+00:00"
+    },
+    "mapping_query": "not_attempted_after_failure",
+    "network_query": "not_attempted_after_failure",
+    "parameters": {
+      "species": 9606,
+      "required_score": 700,
+      "add_nodes": 0,
+      "network_type": "functional",
+      "seed_symbols": [
+        "CYP2D6",
+        "MAOA",
+        "SLC6A4"
+      ]
+    }
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "protected_files": 50,
+  "all_protected_originals_unchanged": true,
+  "current_local_check_count": 117,
+  "current_local_checks_passed": true,
+  "generation_calls": [
+    {
+      "record": "01_evidence_audit_response.json",
+      "model": "solar-pro4-260806",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 1786,
+        "prompt_tokens": 162328,
+        "total_tokens": 164114,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0,
+          "text_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": null,
+          "cached_tokens": 0,
+          "image_tokens": null,
+          "text_tokens": null
+        }
+      }
+    },
+    {
+      "record": "02_report_response.json",
+      "model": "solar-pro4-260806",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 8040,
+        "prompt_tokens": 164807,
+        "total_tokens": 172847,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0,
+          "text_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": null,
+          "cached_tokens": 0,
+          "image_tokens": null,
+          "text_tokens": null
+        }
+      }
+    },
+    {
+      "record": "03_revision_response.json",
+      "model": "solar-pro4-260806",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 9225,
+        "prompt_tokens": 172411,
+        "total_tokens": 181636,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0,
+          "text_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": null,
+          "cached_tokens": 152320,
+          "image_tokens": null,
+          "text_tokens": null
+        }
+      }
+    }
+  ],
+  "report_object_exactly_matches_solar_parsed_records": [
+    "03_revision_parsed.json"
+  ],
+  "reference_ids": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+  ],
+  "citation_ids": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+  ],
+  "reference_citation_set_match": true,
+  "planned_pages": 16,
+  "figure_ids": [
+    1,
+    2,
+    3
+  ],
+  "clinical_cited_paragraph_word_counts": {
+    "7": 311,
+    "8": 192
+  },
+  "api_key_literal_found_in_report_files": false,
+  "docx_visible_text_exactly_matches_solar_layout_manifest": true,
+  "docx_original_png_hashes_match": true,
+  "docx_embedded_original_png_count": 3,
+  "docx_sha256": "86cb2001c5ec8a98c7c8ff14b5ee20517ed14c1c53dc8de4421cc091fb4c0596",
+  "actual_pdf_page_count": 16,
+  "page_limit_passed": true,
+  "pdf_page_word_counts": [
+    400,
+    229,
+    352,
+    347,
+    278,
+    187,
+    221,
+    231,
+    265,
+    290,
+    269,
+    264,
+    377,
+    286,
+    196,
+    443
+  ],
+  "pdf_sha256": "d6bd15cec0d43d395b7df2a6f892ddaa29771f954f147ac071da7719f417ec12",
+  "total_api_prompt_tokens": 499546,
+  "total_api_completion_tokens": 19051,
+  "conservative_list_price_usd_excluding_vat": 0.172725
+}

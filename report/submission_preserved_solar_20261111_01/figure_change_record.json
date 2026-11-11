@@ -1,0 +1,15 @@
+{
+  "original_docx": "report\\solar_pro4_20261104_01\\final_report_solar_pro4_20261104.docx",
+  "original_media": "word/media/image3.png",
+  "old_embedded_image_sha256": "4a39698ef55176b4394ca7d35f6d5dbed60457b56e61c05c7d9cfb88d499a2a6",
+  "replacement_png": "experiment\\final_completion_20261111_01\\final_results\\disease_evidence_counts_english.png",
+  "replacement_sha256": "e8278fe249b3bae4bd2bcfe82378b2c962affb28e8cdf351b92ebce9e020a0dd",
+  "same_chemical_counts": [
+    46,
+    5,
+    1
+  ],
+  "all_original_w_t_text_preserved": true,
+  "other_docx_parts_preserved_except_drawing_geometry": true,
+  "authorship": "Main prose: existing Solar Pro4; figure replacement and supplementary prose: Codex"
+}

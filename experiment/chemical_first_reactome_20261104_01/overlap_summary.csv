@@ -1,0 +1,8 @@
+﻿comparison_type,comparison,shared_gene_count,shared_genes
+drug_pair,Sertraline + Tramadol,2,CASP3|CYP2D6
+drug_pair,Sertraline + Dextromethorphan,5,CYP2C19|CYP2D6|CYP3A4|KCNH2|TNF
+drug_pair,Tramadol + Dextromethorphan,1,CYP2D6
+three_drugs,All three drugs,1,CYP2D6
+reactome_reference,Sertraline + Reactome reference,2,MAOA|SLC6A4
+reactome_reference,Tramadol + Reactome reference,0,
+reactome_reference,Dextromethorphan + Reactome reference,0,

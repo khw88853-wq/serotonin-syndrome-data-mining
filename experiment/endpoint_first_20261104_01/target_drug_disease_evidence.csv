@@ -1,0 +1,4 @@
+﻿drug,chemical_id,disease_id,direct_evidence,reference_count,references_or_pmids,reference_status,relationship_type
+Sertraline,D020280,MESH:D020230,marker/mechanism,6,,원본에 문헌 수만 있음,chemical-disease
+Tramadol,D014147,MESH:D020230,marker/mechanism,3,,원본에 문헌 수만 있음,chemical-disease
+Dextromethorphan,D003915,MESH:D020230,marker/mechanism,1,,원본에 문헌 수만 있음,chemical-disease

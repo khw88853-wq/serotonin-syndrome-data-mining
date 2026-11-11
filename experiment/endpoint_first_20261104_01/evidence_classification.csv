@@ -1,0 +1,4 @@
+﻿evidence_class,unique_chemical_count,counting_rule
+marker/mechanism만,46,서로 배타적인 분류; Chemical ID 기준
+therapeutic만,5,서로 배타적인 분류; Chemical ID 기준
+두 분류 모두,1,서로 배타적인 분류; Chemical ID 기준

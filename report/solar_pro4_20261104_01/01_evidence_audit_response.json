@@ -1,0 +1,45 @@
+{
+  "id": "8f2f437c-5449-4fc9-9008-cbcee937a457",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "{\n  \"verified_results\": {\n    \"chemical_first_counts\": {\n      \"Sertraline\": {\"chemical_id\": \"D020280\", \"raw_rows\": 217, \"target_rows\": 217, \"selected_rows\": 143, \"unique_genes\": 109, \"reactome_overlap\": [\"MAOA\", \"SLC6A4\"]},\n      \"Tramadol\": {\"chemical_id\": \"D014147\", \"raw_rows\": 127, \"target_rows\": 124, \"selected_rows\": 21, \"unique_genes\": 9, \"reactome_overlap\": []},\n      \"Dextromethorphan\": {\"chemical_id\": \"D003915\", \"raw_rows\": 209, \"target_rows\": 200, \"selected_rows\": 59, \"unique_genes\": 15, \"reactome_overlap\": []}\n    },\n    \"pairwise_intersections\": {\n      \"Sertraline + Tramadol\": [\"CASP3\", \"CYP2D6\"],\n      \"Sertraline + Dextromethorphan\": [\"CYP2C19\", \"CYP2D6\", \"CYP3A4\", \"KCNH2\", \"TNF\"],\n      \"Tramadol + Dextromethorphan\": [\"CYP2D6\"],\n      \"three_drugs\": [\"CYP2D6\"]\n    },\n    \"union_unique_genes\": 126,\n    \"drug_gene_pairs\": 133,\n    \"selected_interaction_rows\": 223,\n    \"reactome_representative\": [{\"gene\": \"ALDH2\", \"uniprot\": \"P05091\"}, {\"gene\": \"MAOA\", \"uniprot\": \"P21397\"}, {\"gene\": \"SLC6A4\", \"uniprot\": \"P31645\"}],\n    \"endpoint_first\": {\n      \"disease_id\": \"MESH:D020230\",\n      \"total_chemicals\": 52,\n      \"exclusive_classes\": {\"marker/mechanism만\": 46, \"therapeutic만\": 5, \"두 분류 모두\": 1},\n      \"inclusive_counts_note\": \"marker/mechanism 47, therapeutic 6, intersection 1\",\n      \"target_drugs\": {\n        \"Sertraline\": {\"direct_evidence\": \"marker/mechanism\", \"reference_count\": 6},\n        \"Tramadol\": {\"direct_evidence\": \"marker/mechanism\", \"reference_count\": 3},\n        \"Dextromethorphan\": {\"direct_evidence\": \"marker/mechanism\", \"reference_count\": 1}\n      },\n      \"indirect_candidate_rows\": 133,\n      \"indirect_candidate_unique_genes\": 126,\n      \"all_candidates_not_direct\": true,\n      \"all_candidates_not_independent\": true\n    },\n    \"provenance_notes\": {\n      \"ctd_exports\": \"User-provided; homepage recorded, exact export URLs/DB release/query dates not recorded\",\n      \"reactome_json\": \"User-provided download-path record; pathway ID not verifiable from JSON\",\n      \"pubchem_cids\": {\"Sertraline\": 68617, \"Tramadol\": 33741, \"Dextromethorphan\": 5360696},\n      \"curated_gene_disease\": \"Not locally available; 0-count is a user-reported observation, not verified by this code\"\n    }\n  },\n  \"discrepancies\": [],\n  \"unsupported_claims_to_avoid\": [\n    \"Direct gene-disease evidence for serotonin syndrome from these files\",\n    \"Independent biological validation of shared genes\",\n    \"Synergistic or increased toxicity from co-administration\",\n    \"Clinical risk ranking from gene counts, reference counts, or overlaps\",\n    \"That Homo sapiens label means patient clinical evidence\",\n    \"That marker/mechanism means confirmed cause or toxicity magnitude\",\n    \"That therapeutic classification means disease-causing\",\n    \"That CYP2D6 or MAOA/SLC6A4 overlaps establish serotonin syndrome causality\",\n    \"PMIDs, patient numbers, effect sizes, p-values, FDR, or synergy scores from these datasets\",\n    \"That reexecution hash equality is independent biological validation\",\n    \"Exact CTD export URLs, retrieval dates, or DB versions not present in local provenance\",\n    \"That PubChem CIDs equal CTD substance concepts including salts/stereochemistry\"\n  ],\n  \"reference_plan\": {\n    \"dataset_citations\": [\"User-provided CTD chemical-gene exports (Sertraline D020280, Tramadol D014147, Dextromethorphan D003915)\", \"User-provided CTD serotonin syndrome chemical-disease export (MESH:D020230)\", \"User-provided Reactome referenceEntities.json and participating-molecule TSV\", \"Local compound/disease identifier reference transcriptions (PubChem page-index, MeSH/MedGen cross-reference)\"],\n    \"analysis_citations\": [\"Chemical First local analysis folder (analyze.py, README.md, CSVs, PNGs, verification.json, source_manifest.csv)\", \"Endpoint First local analysis folder (analyze.py, README.md, CSVs, PNGs, verification.json, reexecution_validation.json, reexecution/)\"],\n    \"external_background_citations\": [\"DailyMed sertraline label (historical, updated 2020-09-28; sections 5.2, 5.4, 7.1)\", \"DailyMed tramadol label (historical, updated 2015-05-22; Clinical Pharmacology, Special Populations, Serotonin Syndrome Risk, Drug Interactions)\"],\n    \"citation_limits\": \"Paraphrase at most 170 words from sertraline label and 170 words from tramadol label across the entire report; no direct quotations; do not fabricate papers or imply raw CTD PMIDs were read\"\n  },\n  \"required_caveats\": [\n    \"Chemical-disease and chemical-gene records were linked by Chemical ID to identify indirect candidates for mechanistic review; this is not direct gene-disease evidence or independent biological validation.\",\n    \"Shared gene annotations do not establish causality, clinical risk, or synergistic toxicity during co-administration.\",\n    \"Direct curated gene-disease evidence for serotonin syndrome was not locally available; the reported 0-count is a user observation, not verified here.\",\n    \"Endpoint First is a chemical-disease-first linkage for three pre-selected drugs; it is not an independent disease-derived gene list compared with Chemical First.\",\n    \"Reactome/UniProt proteins are pathway-mechanism reference entries, not serotonin syndrome direct disease genes.\",\n    \"Reference Count is a literature count, not PMID list, patient count, or risk score; chemical-disease file has no organism column.\",\n    \"Reexecution hash equality demonstrates computational reproducibility, not independent biological validation.\",\n    \"No network analysis, pathway enrichment, statistical testing, dose-response, or co-administration interaction testing was performed.\",\n    \"External label background is historical and limited; do not present as current labeling or as proof of interaction synergy.\"\n  ],\n  \"figure_caption_requirements\": {\n    \"recommended_figures\": [\n      \"experiment/chemical_first_reactome_20261104_01/gene_counts.png\",\n      \"experiment/chemical_first_reactome_20261104_01/common_gene_counts.png\",\n      \"experiment/endpoint_first_20261104_01/disease_evidence_counts.png\"\n    ],\n    \"avoid_redundant_figure\": \"experiment/endpoint_first_20261104_01/drug_gene_counts.png (repeats 109/9/15)\",\n    \"caption_rules\": [\n      \"English captions and category descriptions for any Korean-labeled figure\",\n      \"State that bars start at zero and show exact counts\",\n      \"Note that 0-count categories are explicitly shown where applicable\",\n      \"Clarify that counts are record-level aggregations, not patient numbers or effect sizes\",\n      \"For common_gene_counts.png, note inclusive pairwise counts include the three-drug shared gene CYP2D6\",\n      \"For disease_evidence_counts.png, note exclusive 46/5/1 and that inclusive 47/6 includes one overlapping chemical\"\n    ]\n  }\n}",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null
+      }
+    }
+  ],
+  "created": 1793769774,
+  "model": "solar-pro4-260806",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 1786,
+    "prompt_tokens": 162328,
+    "total_tokens": 164114,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": null,
+      "cached_tokens": 0,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  }
+}

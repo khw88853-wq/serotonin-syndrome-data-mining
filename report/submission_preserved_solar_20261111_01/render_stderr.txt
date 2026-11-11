@@ -1,0 +1,5 @@
+File C:\Users\DS\Desktop\data-mining-final\report\render_preserved_submission_20261111.ps1 cannot be loaded because run
+ning scripts is disabled on this system. For more information, see about_Execution_Policies at https:/go.microsoft.com/
+fwlink/?LinkID=135170.
+    + CategoryInfo          : SecurityError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : UnauthorizedAccess

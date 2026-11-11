@@ -1,0 +1,47 @@
+[
+  {
+    "number": 1,
+    "path": "experiment/chemical_first_reactome_20261104_01/gene_counts.png",
+    "sha256": "fc87ea6a7416240510d11705ccfdb23865ce7be81b4ba87b1d9bfb112ca439c6",
+    "pixels": [
+      2700,
+      1500
+    ],
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "human_inspection": "Codex opened and visually inspected the source PNG; Solar receives this text description and underlying CSV only, no image pixels.",
+    "description": "Human-only exact-ID unique CTD gene symbols: Sertraline 109, Tramadol 9, Dextromethorphan 15; vertical count axis starts at zero; existing English labels."
+  },
+  {
+    "number": 2,
+    "path": "experiment/chemical_first_reactome_20261104_01/common_gene_counts.png",
+    "sha256": "385e8e5accd92ef17b1ccdbdce70f4aae407b8ecab0554d210e9037b8f6c5a1c",
+    "pixels": [
+      3900,
+      1650
+    ],
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "human_inspection": "Codex opened and visually inspected the source PNG; Solar receives this text description and underlying CSV only, no image pixels.",
+    "description": "Left horizontal bars: inclusive pairwise intersections 2,5,1 and all-three 1. Right: Reactome reference intersections 2,0,0. All count axes start at zero; zero categories explicitly shown. Existing English labels."
+  },
+  {
+    "number": 3,
+    "path": "experiment/endpoint_first_20261104_01/disease_evidence_counts.png",
+    "sha256": "4a39698ef55176b4394ca7d35f6d5dbed60457b56e61c05c7d9cfb88d499a2a6",
+    "pixels": [
+      3000,
+      1800
+    ],
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "human_inspection": "Codex opened and visually inspected the source PNG; Solar receives this text description and underlying CSV only, no image pixels.",
+    "description": "Korean labels: title means Direct evidence classification of chemicals related to serotonin syndrome; y-axis means unique chemical count; categories left-to-right are marker/mechanism only 46, therapeutic only 5, both 1. Baseline zero. Footer describes MESH:D020230, 52 chemicals, exclusive categories, and no risk ranking."
+  }
+]
