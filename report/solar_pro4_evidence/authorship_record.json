@@ -1,0 +1,45 @@
+{
+  "basis": "Derived metadata from actual saved Upstage API response records; no API call in preparation",
+  "records": [
+    {
+      "source_record": "report/solar_pro4_20261104_01/01_evidence_audit_response.json",
+      "source_record_sha256": "d4d3a9e80c6043692fbf10324858953470bc8afa79d6a4f13f5e3942656d6b28",
+      "actual_model": "solar-pro4-260806",
+      "created": 1793769774,
+      "finish_reasons": [
+        "stop"
+      ],
+      "message_content_sha256": [
+        "759f30efd233e690e750992ca148c033b7796a81463465ad67c0c76c602fa53a"
+      ]
+    },
+    {
+      "source_record": "report/solar_pro4_20261104_01/02_report_response.json",
+      "source_record_sha256": "fdde82f822a5be157fc2dc6aafdb42fe3cdc03d6dc7b105cfc7c6ea35dd8df97",
+      "actual_model": "solar-pro4-260806",
+      "created": 1793769776,
+      "finish_reasons": [
+        "stop"
+      ],
+      "message_content_sha256": [
+        "d56a10d3e47d4146c03cb64f5cd388fe776d5181e51495cdd8cdd3cc499cdb72"
+      ]
+    },
+    {
+      "source_record": "report/solar_pro4_20261104_01/03_revision_response.json",
+      "source_record_sha256": "7c21f456d02c966f7860ba9827c54528679ca304f63dd948b81a420f3bd30afe",
+      "actual_model": "solar-pro4-260806",
+      "created": 1793769934,
+      "finish_reasons": [
+        "stop"
+      ],
+      "message_content_sha256": [
+        "16db5d5e983adb8d0f66fdc3bca6b0cc8933c0e4a0b3a43c0152603a6c55e974"
+      ]
+    }
+  ],
+  "original_response_payloads_included": false,
+  "main_body": "Existing Solar Pro4 prose",
+  "english_figure_replacement": "Codex, same 46/5/1 underlying counts",
+  "supplement": "Codex, explicitly disclosed; not Solar Pro4"
+}

@@ -1,0 +1,32 @@
+{
+  "audited_utc": "2026-11-16T07:08:34.622512+00:00",
+  "normal_reruns_successful": true,
+  "all_normal_csv_identical": true,
+  "all_normal_png_identical": true,
+  "csv_files_compared": 6,
+  "png_files_compared": 3,
+  "all_required_inputs_exist_inside_project": true,
+  "STRING_raw_only_rerun_successful": true,
+  "STRING_raw_only_csv_png_identical": true,
+  "Cross_raw_only_rerun_successful": false,
+  "Cross_raw_only_failure_expected": true,
+  "Cross_missing_dependencies_in_raw_only_stage": [
+    "experiment\\string_network_20261116_01\\interactions.csv",
+    "experiment\\string_network_20261116_01\\proteins.csv",
+    "experiment\\final_completion_20261111_01\\final_results\\validation.json"
+  ],
+  "Reactome_official_evidence_independently_revalidated": false,
+  "Reactome_limit": "No local official response snapshot or version; original JSON has no pathway ID. Re-execution repeats previously recorded official-web facts, not independent external verification.",
+  "timestamp_path_and_environment_JSON_expected_to_differ": true,
+  "network_guard_active_for_all_runs": true,
+  "network_attempts_observed": [],
+  "API_calls": 0,
+  "packages_installed": false,
+  "GitHub_uploaded": false,
+  "report_modified": false,
+  "protected_existing_file_count": 640,
+  "all_existing_files_unchanged": true,
+  "changed_existing_files": [],
+  "source_scripts_modified": false,
+  "original_readme_modified": false
+}

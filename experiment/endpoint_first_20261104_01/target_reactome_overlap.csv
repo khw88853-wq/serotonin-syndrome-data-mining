@@ -1,0 +1,3 @@
+﻿drug,gene_symbol,evidence_role,is_direct_gene_disease_evidence
+Sertraline,MAOA,간접 후보와 경로 참고 목록의 겹침,False
+Sertraline,SLC6A4,간접 후보와 경로 참고 목록의 겹침,False

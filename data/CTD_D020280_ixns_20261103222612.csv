@@ -1,0 +1,218 @@
+Chemical Name,Chemical ID,CAS RN,Gene Symbol,Gene ID,Interaction,Interaction Actions,References,Organisms
+Sertraline,D020280,79617-96-2,ABCB1,5243,Sertraline results in increased activity of ABCB1 protein,increases^activity,23273999,Homo sapiens
+Sertraline,D020280,79617-96-2,ACACA,31,Sertraline results in increased phosphorylation of ACACA protein,increases^phosphorylation,33124469,Homo sapiens
+Sertraline,D020280,79617-96-2,ADIPOQ,9370,Sertraline results in decreased expression of ADIPOQ mRNA,decreases^expression,38643950,Homo sapiens
+Sertraline,D020280,79617-96-2,AKT1,207,Sertraline inhibits the reaction [INS protein results in increased phosphorylation of and results in increased activity of AKT1 protein],decreases^reaction|increases^activity|increases^phosphorylation,17728140,Rattus norvegicus
+Sertraline,D020280,79617-96-2,ALB,213,Sertraline binds to ALB protein,affects^binding,26471709,Homo sapiens
+Sertraline,D020280,79617-96-2,ASAH1,427,Sertraline results in increased expression of ASAH1 mRNA,increases^expression,15342952,Homo sapiens
+Sertraline,D020280,79617-96-2,ASNS,440,Sertraline results in increased expression of ASNS mRNA,increases^expression,15342952|17567588,Homo sapiens
+Sertraline,D020280,79617-96-2,ATF2,1386,Sertraline results in increased expression of ATF2 mRNA,increases^expression,24865413,Homo sapiens
+Sertraline,D020280,79617-96-2,ATF4,468,Sertraline results in increased expression of ATF4 protein,increases^expression,24865413,Homo sapiens
+Sertraline,D020280,79617-96-2,BCL2,596,Sertraline affects the expression of BCL2 protein,affects^expression,18403212,Mus musculus
+Sertraline,D020280,79617-96-2,BCL2,596,Sertraline results in decreased expression of BCL2 protein,decreases^expression,24194395,Homo sapiens
+Sertraline,D020280,79617-96-2,BDNF,627,Sertraline results in increased expression of BDNF protein,increases^expression,18403212,Mus musculus
+Sertraline,D020280,79617-96-2,CASP3,836,4-phenylbutyric acid inhibits the reaction [Sertraline results in increased activity of CASP3 protein],decreases^reaction|increases^activity,24865413,Homo sapiens
+Sertraline,D020280,79617-96-2,CASP3,836,Sertraline results in increased activity of CASP3 protein,increases^activity,24865413,Homo sapiens
+Sertraline,D020280,79617-96-2,CASP3,836,Sertraline results in increased cleavage of and results in increased activity of CASP3 protein,increases^activity|increases^cleavage,24194395,Homo sapiens
+Sertraline,D020280,79617-96-2,CASP4,837,MAP4K4 mutant form inhibits the reaction [Sertraline results in increased cleavage of CASP4 protein],decreases^reaction|increases^cleavage,24865413,Homo sapiens
+Sertraline,D020280,79617-96-2,CASP4,837,Sertraline results in increased cleavage of CASP4 protein,increases^cleavage,24865413,Homo sapiens
+Sertraline,D020280,79617-96-2,CASP7,840,4-phenylbutyric acid inhibits the reaction [Sertraline results in increased activity of CASP7 protein],decreases^reaction|increases^activity,24865413,Homo sapiens
+Sertraline,D020280,79617-96-2,CASP7,840,Sertraline results in increased activity of CASP7 protein,increases^activity,24865413,Homo sapiens
+Sertraline,D020280,79617-96-2,CASP9,842,Sertraline results in increased cleavage of and results in increased activity of CASP9 protein,increases^activity|increases^cleavage,24194395,Homo sapiens
+Sertraline,D020280,79617-96-2,CAT,847,Nitric Oxide promotes the reaction [Sertraline inhibits the reaction [3-nitropropionic acid results in decreased activity of CAT protein]],decreases^activity|decreases^reaction|increases^reaction,20305041,Rattus norvegicus
+Sertraline,D020280,79617-96-2,CAT,847,Sertraline inhibits the reaction [3-nitropropionic acid results in decreased activity of CAT protein],decreases^activity|decreases^reaction,20305041,Rattus norvegicus
+Sertraline,D020280,79617-96-2,CD14,929,Sertraline results in decreased expression of CD14 mRNA,decreases^expression,24865413,Homo sapiens
+Sertraline,D020280,79617-96-2,CEBPA,1050,Sertraline results in increased expression of CEBPA mRNA,increases^expression,39955080,Mus musculus
+Sertraline,D020280,79617-96-2,CREB1,1385,Sertraline results in increased expression of CREB1 mRNA,increases^expression,8601816,Rattus norvegicus
+Sertraline,D020280,79617-96-2,CRH,1392,[Cannabidiol co-treated with Sertraline] results in decreased expression of CRH mRNA,affects^cotreatment|decreases^expression,34262461,Mus musculus
+Sertraline,D020280,79617-96-2,CRYAA,1409,Sertraline results in increased expression of CRYAA mRNA,increases^expression,24865413,Homo sapiens
+Sertraline,D020280,79617-96-2,CUL1,8454,Sertraline results in decreased expression of CUL1 mRNA,decreases^expression,24865413,Homo sapiens
+Sertraline,D020280,79617-96-2,CYP11A1,1583,Sertraline results in decreased expression of CYP11A1 mRNA,decreases^expression,29850907,Rattus norvegicus
+Sertraline,D020280,79617-96-2,CYP17A1,1586,Sertraline results in decreased expression of CYP17A1 mRNA,decreases^expression,29850907,Rattus norvegicus
+Sertraline,D020280,79617-96-2,CYP19A1,1588,Sertraline results in decreased activity of CYP19A1 protein,decreases^activity,26162595,Homo sapiens
+Sertraline,D020280,79617-96-2,CYP21A1,13079,Sertraline results in decreased expression of CYP21A1 mRNA,decreases^expression,29850907,Rattus norvegicus
+Sertraline,D020280,79617-96-2,CYP2B6,1555,CYP2B6 protein results in decreased methylation of and results in increased metabolism of Sertraline,decreases^methylation|increases^metabolic processing,15547048,Homo sapiens
+Sertraline,D020280,79617-96-2,CYP2B6,1555,Sertraline results in decreased activity of CYP2B6 protein,decreases^activity,26599973,Homo sapiens
+Sertraline,D020280,79617-96-2,CYP2B6,1555,[Sertraline results in decreased activity of CYP2B6 protein] which results in decreased metabolism of Bupropion,decreases^activity|decreases^metabolic processing,26599973,Homo sapiens
+Sertraline,D020280,79617-96-2,CYP2C19,1557,CYP2C19 gene polymorphism affects the metabolism of Sertraline,affects^metabolic processing,11452243,Homo sapiens
+Sertraline,D020280,79617-96-2,CYP2C19,1557,CYP2C19 protein results in decreased amination of and results in increased metabolism of Sertraline,decreases^amination|increases^metabolic processing,15547048,Homo sapiens
+Sertraline,D020280,79617-96-2,CYP2C19,1557,CYP2C19 protein results in decreased methylation of and results in increased metabolism of Sertraline,decreases^methylation|increases^metabolic processing,15547048,Homo sapiens
+Sertraline,D020280,79617-96-2,CYP2C19,1557,CYP2C19 protein results in decreased methylation of Sertraline,decreases^methylation,11452243,Homo sapiens
+Sertraline,D020280,79617-96-2,CYP2C19,1557,CYP2C19 protein results in increased metabolism of Sertraline,increases^metabolic processing,11452243,Homo sapiens
+Sertraline,D020280,79617-96-2,CYP2C9,1559,CYP2C9 protein results in decreased methylation of and results in increased metabolism of Sertraline,decreases^methylation|increases^metabolic processing,15547048,Homo sapiens
+Sertraline,D020280,79617-96-2,CYP2C9,1559,Sertraline inhibits the reaction [CYP2C9 protein affects the metabolism of Diclofenac],affects^metabolic processing|decreases^reaction,16081671,Homo sapiens
+Sertraline,D020280,79617-96-2,CYP2D6,1565,CYP2D6 protein affects the metabolism of Sertraline,affects^metabolic processing,8885123,
+Sertraline,D020280,79617-96-2,CYP2D6,1565,CYP2D6 protein results in decreased methylation of and results in increased metabolism of Sertraline,decreases^methylation|increases^metabolic processing,15547048,Homo sapiens
+Sertraline,D020280,79617-96-2,CYP3A4,1576,CYP3A4 protein results in decreased amination of and results in increased metabolism of Sertraline,decreases^amination|increases^metabolic processing,15547048,Homo sapiens
+Sertraline,D020280,79617-96-2,CYP3A4,1576,CYP3A4 protein results in decreased methylation of and results in increased metabolism of Sertraline,decreases^methylation|increases^metabolic processing,15547048,Homo sapiens
+Sertraline,D020280,79617-96-2,CYP3A4,1576,CYP3A4 protein results in increased metabolism of Sertraline,increases^metabolic processing,10653222,
+Sertraline,D020280,79617-96-2,CYP3A4,1576,Sertraline promotes the reaction [CYP3A4 protein results in increased oxidation of 7-benzyloxy-4-trifluoromethylcoumarin],increases^oxidation|increases^reaction,19299527,Homo sapiens
+Sertraline,D020280,79617-96-2,DBH,1621,DBH protein results in increased susceptibility to Sertraline,increases^response to substance,15148402,Mus musculus
+Sertraline,D020280,79617-96-2,DDIT3,1649,4-phenylbutyric acid inhibits the reaction [Sertraline results in increased expression of DDIT3 protein],decreases^reaction|increases^expression,24865413,Homo sapiens
+Sertraline,D020280,79617-96-2,DDIT3,1649,MAP4K4 mutant form inhibits the reaction [Sertraline results in increased expression of DDIT3 protein],decreases^reaction|increases^expression,24865413,Homo sapiens
+Sertraline,D020280,79617-96-2,DDIT3,1649,Sertraline results in increased expression of DDIT3 mRNA,increases^expression,24865413,Homo sapiens
+Sertraline,D020280,79617-96-2,DDIT3,1649,Sertraline results in increased expression of DDIT3 protein,increases^expression,24865413,Homo sapiens
+Sertraline,D020280,79617-96-2,DEPP1,11067,Sertraline results in increased expression of DEPP1 mRNA,increases^expression,15342952|17567588,Homo sapiens
+Sertraline,D020280,79617-96-2,DNAJC5,80331,Sertraline results in increased expression of DNAJC5 mRNA,increases^expression,11257428,Homo sapiens
+Sertraline,D020280,79617-96-2,DNAJC5,80331,Sertraline results in increased expression of DNAJC5 protein,increases^expression,11257428,Homo sapiens
+Sertraline,D020280,79617-96-2,DRD1,1812,Sertraline results in increased expression of DRD1 mRNA,increases^expression,16499906,Rattus norvegicus
+Sertraline,D020280,79617-96-2,DUSP1,1843,Sertraline results in increased expression of DUSP1 mRNA,increases^expression,24865413,Homo sapiens
+Sertraline,D020280,79617-96-2,DUSP10,11221,Sertraline results in increased expression of DUSP10 mRNA,increases^expression,24865413,Homo sapiens
+Sertraline,D020280,79617-96-2,DUSP14,11072,Sertraline results in increased expression of DUSP14 mRNA,increases^expression,24865413,Homo sapiens
+Sertraline,D020280,79617-96-2,DUSP16,80824,Sertraline results in increased expression of DUSP16 mRNA,increases^expression,24865413,Homo sapiens
+Sertraline,D020280,79617-96-2,DUSP8,1850,Sertraline results in increased expression of DUSP8 mRNA,increases^expression,24865413,Homo sapiens
+Sertraline,D020280,79617-96-2,EGFR,1956,Sertraline results in increased expression of EGFR mRNA,increases^expression,24865413,Homo sapiens
+Sertraline,D020280,79617-96-2,EIF2AK3,9451,MAP4K4 mutant form inhibits the reaction [Sertraline results in increased phosphorylation of EIF2AK3 protein],decreases^reaction|increases^phosphorylation,24865413,Homo sapiens
+Sertraline,D020280,79617-96-2,EIF2AK3,9451,Sertraline results in increased expression of and results in increased phosphorylation of EIF2AK3 protein,increases^expression|increases^phosphorylation,24865413,Homo sapiens
+Sertraline,D020280,79617-96-2,EIF2AK3,9451,Sertraline results in increased expression of EIF2AK3 mRNA,increases^expression,24865413,Homo sapiens
+Sertraline,D020280,79617-96-2,EIF2S1,1965,Sertraline results in increased phosphorylation of EIF2S1 protein,increases^phosphorylation,24865413,Homo sapiens
+Sertraline,D020280,79617-96-2,ERN1,2081,Sertraline results in increased expression of ERN1 mRNA,increases^expression,24865413,Homo sapiens
+Sertraline,D020280,79617-96-2,ERVW-1,30816,[Colforsin co-treated with Sertraline] results in increased expression of ERVW-1 mRNA,affects^cotreatment|increases^expression,29679653,Homo sapiens
+Sertraline,D020280,79617-96-2,FABP1,2168,Sertraline results in increased expression of FABP1 mRNA,increases^expression,15342952|17567588,Homo sapiens
+Sertraline,D020280,79617-96-2,FABP4,2167,Sertraline results in decreased expression of FABP4 mRNA,decreases^expression,38643950,Homo sapiens
+Sertraline,D020280,79617-96-2,FASN,2194,Sertraline results in increased expression of FASN mRNA,increases^expression,39955080,Mus musculus
+Sertraline,D020280,79617-96-2,FNDC4,64838,Sertraline results in increased expression of FNDC4 mRNA,increases^expression,15342952|17567588,Homo sapiens
+Sertraline,D020280,79617-96-2,FOS,2353,Sertraline results in decreased expression of FOS mRNA,decreases^expression,7612155,Rattus norvegicus
+Sertraline,D020280,79617-96-2,FOS,2353,Sertraline results in increased expression of FOS mRNA,increases^expression,24865413,Homo sapiens
+Sertraline,D020280,79617-96-2,GADD45A,1647,Sertraline results in increased expression of GADD45A mRNA,increases^expression,24865413,Homo sapiens
+Sertraline,D020280,79617-96-2,GADD45B,4616,Sertraline results in increased expression of GADD45B mRNA,increases^expression,24865413,Homo sapiens
+Sertraline,D020280,79617-96-2,GDPD3,79153,Sertraline results in increased expression of GDPD3 mRNA,increases^expression,15342952|17567588,Homo sapiens
+Sertraline,D020280,79617-96-2,HERPUD1,9709,Sertraline results in increased expression of HERPUD1 mRNA,increases^expression,24865413,Homo sapiens
+Sertraline,D020280,79617-96-2,HPN,3249,Sertraline results in increased expression of HPN mRNA,increases^expression,15342952,Homo sapiens
+Sertraline,D020280,79617-96-2,HSD3B1,3283,Sertraline results in decreased expression of HSD3B1 mRNA,decreases^expression,29850907,Rattus norvegicus
+Sertraline,D020280,79617-96-2,HSPA1A,3303,Sertraline results in increased expression of HSPA1A mRNA,increases^expression,24865413,Homo sapiens
+Sertraline,D020280,79617-96-2,HSPA1B,3304,Sertraline results in increased expression of HSPA1B mRNA,increases^expression,24865413,Homo sapiens
+Sertraline,D020280,79617-96-2,HSPA6,3310,Sertraline results in increased expression of HSPA6 mRNA,increases^expression,24865413,Homo sapiens
+Sertraline,D020280,79617-96-2,HSPA8,3312,Sertraline results in decreased expression of HSPA8 mRNA,decreases^expression,24865413,Homo sapiens
+Sertraline,D020280,79617-96-2,HSPA8,3312,Sertraline results in increased expression of HSPA8 mRNA alternative form,increases^expression,10425221,Rattus norvegicus
+Sertraline,D020280,79617-96-2,HSPA8,3312,Sertraline results in increased expression of HSPA8 protein alternative form,increases^expression,10425221,Rattus norvegicus
+Sertraline,D020280,79617-96-2,HTR1A,3350,[Estradiol co-treated with Sertraline] affects the expression of HTR1A mRNA,affects^cotreatment|affects^expression,18650020,Rattus norvegicus
+Sertraline,D020280,79617-96-2,HTR1A,3350,Sertraline results in increased expression of HTR1A mRNA,increases^expression,18650020,Rattus norvegicus
+Sertraline,D020280,79617-96-2,HTR2A,3356,[Estradiol co-treated with Sertraline] affects the expression of HTR2A mRNA,affects^cotreatment|affects^expression,18650020,Rattus norvegicus
+Sertraline,D020280,79617-96-2,HTR2A,3356,Estradiol promotes the reaction [Sertraline results in increased expression of HTR2A mRNA],increases^expression|increases^reaction,18650020,Rattus norvegicus
+Sertraline,D020280,79617-96-2,HTR2A,3356,Sertraline results in increased expression of HTR2A mRNA,increases^expression,18650020,Rattus norvegicus
+Sertraline,D020280,79617-96-2,HTR2C,3358,[Estradiol co-treated with Sertraline] affects the expression of HTR2C mRNA,affects^cotreatment|affects^expression,18650020,Rattus norvegicus
+Sertraline,D020280,79617-96-2,HTR2C,3358,Estradiol promotes the reaction [Sertraline results in increased expression of HTR2C mRNA],increases^expression|increases^reaction,18650020,Rattus norvegicus
+Sertraline,D020280,79617-96-2,HTR2C,3358,Sertraline results in increased expression of HTR2C mRNA,increases^expression,18650020,Rattus norvegicus
+Sertraline,D020280,79617-96-2,IGF2,3481,Sertraline results in decreased expression of IGF2 mRNA,decreases^expression,38643950,Homo sapiens
+Sertraline,D020280,79617-96-2,INHBE,83729,Sertraline results in increased expression of INHBE mRNA,increases^expression,15342952|17567588,Homo sapiens
+Sertraline,D020280,79617-96-2,INS,3630,Sertraline affects the reaction [INS protein affects the phosphorylation of IRS1 protein],affects^phosphorylation|affects^reaction,17728140,Rattus norvegicus
+Sertraline,D020280,79617-96-2,INS,3630,Sertraline inhibits the reaction [INS protein results in increased phosphorylation of and results in increased activity of AKT1 protein],decreases^reaction|increases^activity|increases^phosphorylation,17728140,Rattus norvegicus
+Sertraline,D020280,79617-96-2,INS1,16333,[Sertraline binds to 2-Hydroxypropyl-beta-cyclodextrin] inhibits the reaction [Alloxan results in decreased expression of INS1 protein],affects^binding|decreases^expression|decreases^reaction,26593071,Rattus norvegicus
+Sertraline,D020280,79617-96-2,INS1,16333,Sertraline inhibits the reaction [Alloxan results in decreased expression of INS1 protein],decreases^expression|decreases^reaction,26593071,Rattus norvegicus
+Sertraline,D020280,79617-96-2,IRS1,3667,Sertraline affects the reaction [INS protein affects the phosphorylation of IRS1 protein],affects^phosphorylation|affects^reaction,17728140,Rattus norvegicus
+Sertraline,D020280,79617-96-2,IRS1,3667,Sertraline results in decreased activity of IRS1 protein,decreases^activity,17728140,Rattus norvegicus
+Sertraline,D020280,79617-96-2,JUN,3725,Sertraline results in increased expression of and results in increased phosphorylation of JUN protein,increases^expression|increases^phosphorylation,24194395,Homo sapiens
+Sertraline,D020280,79617-96-2,JUN,3725,Sertraline results in increased expression of JUN mRNA,increases^expression,24865413,Homo sapiens
+Sertraline,D020280,79617-96-2,JUND,3727,Sertraline results in increased expression of JUND mRNA,increases^expression,24865413,Homo sapiens
+Sertraline,D020280,79617-96-2,KCNH2,3757,Sertraline results in decreased activity of KCNH2 protein,decreases^activity,28551711,Homo sapiens
+Sertraline,D020280,79617-96-2,KCNJ3,3760,Sertraline inhibits the reaction [Ethanol results in increased activity of [KCNJ3 mRNA co-treated with KCNJ6 mRNA]],affects^cotreatment|decreases^reaction|increases^activity,22164246,Mus musculus
+Sertraline,D020280,79617-96-2,KCNJ3,3760,Sertraline results in decreased activity of [KCNJ3 mRNA co-treated with KCNJ5 mRNA],affects^cotreatment|decreases^activity,22164246,Mus musculus
+Sertraline,D020280,79617-96-2,KCNJ3,3760,Sertraline results in decreased activity of [KCNJ3 mRNA co-treated with KCNJ6 mRNA],affects^cotreatment|decreases^activity,22164246,Mus musculus
+Sertraline,D020280,79617-96-2,KCNJ5,3762,Sertraline results in decreased activity of [KCNJ3 mRNA co-treated with KCNJ5 mRNA],affects^cotreatment|decreases^activity,22164246,Mus musculus
+Sertraline,D020280,79617-96-2,KCNJ6,3763,Sertraline inhibits the reaction [Ethanol results in increased activity of [KCNJ3 mRNA co-treated with KCNJ6 mRNA]],affects^cotreatment|decreases^reaction|increases^activity,22164246,Mus musculus
+Sertraline,D020280,79617-96-2,KCNJ6,3763,Sertraline results in decreased activity of [KCNJ3 mRNA co-treated with KCNJ6 mRNA],affects^cotreatment|decreases^activity,22164246,Mus musculus
+Sertraline,D020280,79617-96-2,LHB,3972,Sertraline results in increased expression of LHB protein,increases^expression,29850907,Rattus norvegicus
+Sertraline,D020280,79617-96-2,LPL,4023,Sertraline results in decreased expression of LPL mRNA,decreases^expression,38643950,Homo sapiens
+Sertraline,D020280,79617-96-2,LPL,4023,Sertraline results in increased expression of LPL mRNA,increases^expression,39955080,Mus musculus
+Sertraline,D020280,79617-96-2,LSS,4047,Sertraline results in increased expression of LSS mRNA,increases^expression,15342952|17567588,Homo sapiens
+Sertraline,D020280,79617-96-2,MAOA,4128,MAOA protein results in decreased amination of and results in increased metabolism of Sertraline,decreases^amination|increases^metabolic processing,15547048,Homo sapiens
+Sertraline,D020280,79617-96-2,MAOB,4129,MAOB protein results in decreased amination of and results in increased metabolism of Sertraline,decreases^amination|increases^metabolic processing,15547048,Homo sapiens
+Sertraline,D020280,79617-96-2,MAP1LC3B,81631,dorsomorphin inhibits the reaction [Sertraline results in increased lipidation of MAP1LC3B protein],decreases^reaction|increases^lipidation,33124469,Homo sapiens
+Sertraline,D020280,79617-96-2,MAP1LC3B,81631,Sertraline results in increased lipidation of MAP1LC3B protein,increases^lipidation,33124469,Homo sapiens
+Sertraline,D020280,79617-96-2,MAP3K13,9175,Sertraline results in increased expression of MAP3K13 mRNA,increases^expression,24865413,Homo sapiens
+Sertraline,D020280,79617-96-2,MAP3K8,1326,Sertraline results in increased expression of MAP3K8 mRNA,increases^expression,24865413,Homo sapiens
+Sertraline,D020280,79617-96-2,MAP4K4,9448,MAP4K4 mutant form inhibits the reaction [Sertraline results in increased cleavage of CASP4 protein],decreases^reaction|increases^cleavage,24865413,Homo sapiens
+Sertraline,D020280,79617-96-2,MAP4K4,9448,MAP4K4 mutant form inhibits the reaction [Sertraline results in increased expression of DDIT3 protein],decreases^reaction|increases^expression,24865413,Homo sapiens
+Sertraline,D020280,79617-96-2,MAP4K4,9448,MAP4K4 mutant form inhibits the reaction [Sertraline results in increased phosphorylation of EIF2AK3 protein],decreases^reaction|increases^phosphorylation,24865413,Homo sapiens
+Sertraline,D020280,79617-96-2,MAP4K4,9448,Sertraline results in decreased expression of MAP4K4 mRNA,decreases^expression,24865413,Homo sapiens
+Sertraline,D020280,79617-96-2,MAPK1,5594,2-(2-amino-3-methoxyphenyl)-4H-1-benzopyran-4-one inhibits the reaction [Sertraline results in increased phosphorylation of and results in increased activity of MAPK1 protein],decreases^reaction|increases^activity|increases^phosphorylation,17728140,Rattus norvegicus
+Sertraline,D020280,79617-96-2,MAPK1,5594,"2-(2-chloro-4-iodophenylamino)-N-cyclopropylmethoxy-3,4-difluorobenzamide inhibits the reaction [Sertraline results in increased phosphorylation of MAPK1 protein]",decreases^reaction|increases^phosphorylation,24194395,Homo sapiens
+Sertraline,D020280,79617-96-2,MAPK1,5594,Sertraline results in increased phosphorylation of and results in increased activity of MAPK1 protein,increases^activity|increases^phosphorylation,17728140,Rattus norvegicus
+Sertraline,D020280,79617-96-2,MAPK1,5594,Sertraline results in increased phosphorylation of MAPK1 protein,increases^phosphorylation,24194395,Homo sapiens
+Sertraline,D020280,79617-96-2,MAPK3,5595,2-(2-amino-3-methoxyphenyl)-4H-1-benzopyran-4-one inhibits the reaction [Sertraline results in increased phosphorylation of and results in increased activity of MAPK3 protein],decreases^reaction|increases^activity|increases^phosphorylation,17728140,Rattus norvegicus
+Sertraline,D020280,79617-96-2,MAPK3,5595,Sertraline results in increased phosphorylation of and results in increased activity of MAPK3 protein,increases^activity|increases^phosphorylation,17728140,Rattus norvegicus
+Sertraline,D020280,79617-96-2,MAPK3,5595,Sertraline results in increased phosphorylation of MAPK3 protein,increases^phosphorylation,24194395,Homo sapiens
+Sertraline,D020280,79617-96-2,MAPK8,5599,pyrazolanthrone inhibits the reaction [Sertraline results in increased phosphorylation of and results in increased activity of MAPK8 protein],decreases^reaction|increases^activity|increases^phosphorylation,17728140,Rattus norvegicus
+Sertraline,D020280,79617-96-2,MAPK8,5599,Sertraline results in increased phosphorylation of and results in increased activity of MAPK8 protein,increases^activity|increases^phosphorylation,17728140,Rattus norvegicus
+Sertraline,D020280,79617-96-2,MAPK8IP3,23162,Sertraline results in increased expression of MAPK8IP3 mRNA,increases^expression,24865413,Homo sapiens
+Sertraline,D020280,79617-96-2,MAPT,4137,Chloroquine inhibits the reaction [Sertraline results in decreased expression of and results in decreased cleavage of MAPT protein],decreases^cleavage|decreases^expression|decreases^reaction,33124469,Homo sapiens
+Sertraline,D020280,79617-96-2,MAPT,4137,dorsomorphin inhibits the reaction [Sertraline results in decreased expression of and results in decreased cleavage of MAPT protein],decreases^cleavage|decreases^expression|decreases^reaction,33124469,Homo sapiens
+Sertraline,D020280,79617-96-2,MAPT,4137,Sertraline results in decreased expression of and results in decreased cleavage of MAPT protein,decreases^cleavage|decreases^expression,33124469,Homo sapiens
+Sertraline,D020280,79617-96-2,MCL1,4170,Sertraline results in decreased expression of MCL1 protein,decreases^expression,24194395,Homo sapiens
+Sertraline,D020280,79617-96-2,MTOR,2475,Sertraline results in decreased phosphorylation of MTOR protein,decreases^phosphorylation,33124469,Homo sapiens|Mus musculus
+Sertraline,D020280,79617-96-2,MTOR,2475,VDAC1 protein affects the reaction [Sertraline results in decreased phosphorylation of MTOR protein],affects^reaction|decreases^phosphorylation,33124469,Mus musculus
+Sertraline,D020280,79617-96-2,MYC,4609,Sertraline results in increased expression of MYC mRNA,increases^expression,24865413,Homo sapiens
+Sertraline,D020280,79617-96-2,NFE2L2,4780,Sertraline results in increased expression of NFE2L2 mRNA,increases^expression,24865413,Homo sapiens
+Sertraline,D020280,79617-96-2,NFKB1,4790,Sertraline results in increased expression of NFKB1 mRNA,increases^expression,24865413,Homo sapiens
+Sertraline,D020280,79617-96-2,NFKB2,4791,Sertraline results in increased expression of NFKB2 mRNA,increases^expression,24865413,Homo sapiens
+Sertraline,D020280,79617-96-2,NR0B2,8431,Sertraline results in increased expression of NR0B2 mRNA,increases^expression,15342952,Homo sapiens
+Sertraline,D020280,79617-96-2,NUPR1,26471,Sertraline results in increased expression of NUPR1 mRNA,increases^expression,15342952|17567588,Homo sapiens
+Sertraline,D020280,79617-96-2,PECAM1,5175,Sertraline results in decreased expression of PECAM1 protein,decreases^expression,15932816,Homo sapiens
+Sertraline,D020280,79617-96-2,PF4,5196,Sertraline results in decreased expression of PF4 protein,decreases^expression,15932816,Homo sapiens
+Sertraline,D020280,79617-96-2,PHYH,5264,Sertraline results in increased expression of PHYH mRNA,increases^expression,15342952,Homo sapiens
+Sertraline,D020280,79617-96-2,PPARG,5468,Sertraline results in decreased expression of PPARG protein,decreases^expression,39955080,Mus musculus
+Sertraline,D020280,79617-96-2,PPARG,5468,Sertraline results in increased expression of PPARG mRNA,increases^expression,39955080,Mus musculus
+Sertraline,D020280,79617-96-2,PPBP,5473,Sertraline results in decreased expression of PPBP protein,decreases^expression,12912814,Homo sapiens
+Sertraline,D020280,79617-96-2,PPP1R15A,23645,Sertraline results in increased expression of PPP1R15A mRNA,increases^expression,24865413,Homo sapiens
+Sertraline,D020280,79617-96-2,PTGS2,5743,Sertraline results in decreased expression of PTGS2 mRNA,decreases^expression,17499975,Homo sapiens
+Sertraline,D020280,79617-96-2,PTGS2,5743,Sertraline results in decreased expression of PTGS2 protein,decreases^expression,17499975,Homo sapiens
+Sertraline,D020280,79617-96-2,RBX1,9978,Sertraline results in decreased expression of RBX1 mRNA,decreases^expression,24865413,Homo sapiens
+Sertraline,D020280,79617-96-2,RELB,5971,Sertraline results in increased expression of RELB mRNA,increases^expression,24865413,Homo sapiens
+Sertraline,D020280,79617-96-2,RNF103,7844,Sertraline results in increased expression of RNF103 mRNA,increases^expression,11071867,Rattus norvegicus
+Sertraline,D020280,79617-96-2,RPS6KA3,6197,Sertraline results in decreased expression of RPS6KA3 mRNA,decreases^expression,24865413,Homo sapiens
+Sertraline,D020280,79617-96-2,RPS6KB1,6198,Sertraline results in decreased phosphorylation of RPS6KB1 protein,decreases^phosphorylation,33124469,Homo sapiens|Mus musculus
+Sertraline,D020280,79617-96-2,RPS6KB1,6198,Sertraline results in increased phosphorylation of and results in increased activity of RPS6KB1 protein,increases^activity|increases^phosphorylation,17728140,Rattus norvegicus
+Sertraline,D020280,79617-96-2,RPS6KB1,6198,Sirolimus inhibits the reaction [Sertraline results in increased phosphorylation of and results in increased activity of RPS6KB1 protein],decreases^reaction|increases^activity|increases^phosphorylation,17728140,Rattus norvegicus
+Sertraline,D020280,79617-96-2,RPS6KB1,6198,VDAC1 protein affects the reaction [Sertraline results in decreased phosphorylation of RPS6KB1 protein],affects^reaction|decreases^phosphorylation,33124469,Mus musculus
+Sertraline,D020280,79617-96-2,SEC61G,23480,Sertraline results in decreased expression of SEC61G mRNA,decreases^expression,24865413,Homo sapiens
+Sertraline,D020280,79617-96-2,SELE,6401,Sertraline results in decreased expression of SELE protein,decreases^expression,12912814|15932816,Homo sapiens
+Sertraline,D020280,79617-96-2,SELP,6403,Sertraline results in decreased expression of SELP protein,decreases^expression,12912814|15932816,Homo sapiens
+Sertraline,D020280,79617-96-2,SELS,100186840,Sertraline results in increased expression of SELS mRNA,increases^expression,24865413,Homo sapiens
+Sertraline,D020280,79617-96-2,SER-7,180565,SER-7 protein results in increased susceptibility to Sertraline,increases^response to substance,20739712,Caenorhabditis elegans
+Sertraline,D020280,79617-96-2,SERPINA3,12,Sertraline results in increased expression of SERPINA3 mRNA,increases^expression,15342952|17567588,Homo sapiens
+Sertraline,D020280,79617-96-2,SERPINI1,5274,Sertraline results in increased expression of SERPINI1 mRNA,increases^expression,16637596,Rattus norvegicus
+Sertraline,D020280,79617-96-2,SKP1,6500,Sertraline results in decreased expression of SKP1 mRNA,decreases^expression,24865413,Homo sapiens
+Sertraline,D020280,79617-96-2,SLC2A3,6515,Sertraline results in decreased expression of SLC2A3 mRNA,decreases^expression,15342952|17567588,Homo sapiens
+Sertraline,D020280,79617-96-2,SLC6A4,6532,[Cannabidiol co-treated with Sertraline] results in increased expression of SLC6A4 mRNA,affects^cotreatment|increases^expression,34262461,Mus musculus
+Sertraline,D020280,79617-96-2,SLC6A4,6532,[Estradiol co-treated with Sertraline] affects the expression of SLC6A4 mRNA,affects^cotreatment|affects^expression,18650020,Rattus norvegicus
+Sertraline,D020280,79617-96-2,SLC6A4,6532,Estradiol promotes the reaction [Sertraline results in increased expression of SLC6A4 mRNA],increases^expression|increases^reaction,18650020,Rattus norvegicus
+Sertraline,D020280,79617-96-2,SLC6A4,6532,Sertraline binds to SLC6A4 protein,affects^binding,33124469,Homo sapiens
+Sertraline,D020280,79617-96-2,SLC6A4,6532,Sertraline inhibits the reaction [Monocrotaline results in increased expression of SLC6A4 mRNA],decreases^reaction|increases^expression,17042913,Homo sapiens
+Sertraline,D020280,79617-96-2,SLC6A4,6532,Sertraline results in decreased expression of SLC6A4 protein,decreases^expression,12151556|18923402,Mus musculus|Rattus norvegicus
+Sertraline,D020280,79617-96-2,SLC6A4,6532,[Sertraline results in decreased expression of SLC6A4 protein] which results in decreased metabolism of Selective Serotonin Reuptake Inhibitors,decreases^expression|decreases^metabolic processing,12151556,Rattus norvegicus
+Sertraline,D020280,79617-96-2,SLC6A4,6532,Sertraline results in increased expression of SLC6A4 mRNA,increases^expression,18650020|34262461,Mus musculus|Rattus norvegicus
+Sertraline,D020280,79617-96-2,SLC6A4,6532,SLC6A4 promoter polymorphism results in increased susceptibility to Sertraline,increases^response to substance,12955294,Homo sapiens
+Sertraline,D020280,79617-96-2,SLC6A4,6532,SLC6A4 protein affects the susceptibility to Sertraline,affects^response to substance,12955294,Homo sapiens
+Sertraline,D020280,79617-96-2,SQSTM1,8878,aloxistatin promotes the reaction [Sertraline results in increased expression of SQSTM1 protein],increases^expression|increases^reaction,33124469,Homo sapiens
+Sertraline,D020280,79617-96-2,SQSTM1,8878,Sertraline results in increased expression of SQSTM1 protein,increases^expression,33124469,Homo sapiens
+Sertraline,D020280,79617-96-2,SREBF1,6720,Sertraline results in decreased expression of SREBF1 mRNA,decreases^expression,39955080,Mus musculus
+Sertraline,D020280,79617-96-2,SREBF1,6720,Sertraline results in decreased expression of SREBF1 protein,decreases^expression,39955080,Mus musculus
+Sertraline,D020280,79617-96-2,SSR2,6746,Sertraline results in increased expression of SSR2 mRNA,increases^expression,24865413,Homo sapiens
+Sertraline,D020280,79617-96-2,STAR,6770,Sertraline results in decreased expression of STAR mRNA,decreases^expression,29850907,Rattus norvegicus
+Sertraline,D020280,79617-96-2,STAT3,6774,Sertraline results in decreased expression of STAT3 mRNA,decreases^expression,17499975,Homo sapiens
+Sertraline,D020280,79617-96-2,STAT3,6774,Sertraline results in decreased expression of STAT3 protein,decreases^expression,17499975,Homo sapiens
+Sertraline,D020280,79617-96-2,STK11,6794,Sertraline results in increased phosphorylation of STK11 protein,increases^phosphorylation,33124469,Homo sapiens
+Sertraline,D020280,79617-96-2,STMN1,3925,Sertraline results in decreased expression of STMN1 mRNA,decreases^expression,24865413,Homo sapiens
+Sertraline,D020280,79617-96-2,SYVN1,84447,Sertraline results in increased expression of SYVN1 mRNA,increases^expression,24865413,Homo sapiens
+Sertraline,D020280,79617-96-2,TAGLN,6876,Sertraline results in decreased expression of TAGLN mRNA,decreases^expression,15342952,Homo sapiens
+Sertraline,D020280,79617-96-2,TAOK2,9344,Sertraline results in increased expression of TAOK2 mRNA,increases^expression,24865413,Homo sapiens
+Sertraline,D020280,79617-96-2,TFAP2A,7020,Sertraline results in increased expression of TFAP2A protein,increases^expression,28844482,Homo sapiens
+Sertraline,D020280,79617-96-2,TNF,7124,Sertraline results in decreased secretion of TNF protein,decreases^secretion,17499975,Homo sapiens
+Sertraline,D020280,79617-96-2,TNF,7124,Sertraline results in increased expression of TNF mRNA,increases^expression,24194395|24865413,Homo sapiens
+Sertraline,D020280,79617-96-2,TPH2,121278,N-(2-(4-bromocinnamylamino)ethyl)-5-isoquinolinesulfonamide inhibits the reaction [Sertraline results in increased expression of TPH2 mRNA],decreases^reaction|increases^expression,11901216,Rattus norvegicus
+Sertraline,D020280,79617-96-2,TPH2,121278,Sertraline results in increased activity of TPH2 protein,increases^activity,11901216,Rattus norvegicus
+Sertraline,D020280,79617-96-2,TPH2,121278,Sertraline results in increased expression of TPH2 mRNA,increases^expression,11901216,Rattus norvegicus
+Sertraline,D020280,79617-96-2,TPH2,121278,Sertraline results in increased expression of TPH2 protein,increases^expression,11901216,Rattus norvegicus
+Sertraline,D020280,79617-96-2,TXNDC5,81567,Sertraline results in decreased expression of TXNDC5 mRNA,decreases^expression,24865413,Homo sapiens
+Sertraline,D020280,79617-96-2,UBE2D4,51619,Sertraline results in decreased expression of UBE2D4 mRNA,decreases^expression,24865413,Homo sapiens
+Sertraline,D020280,79617-96-2,UBE2G1,7326,Sertraline results in decreased expression of UBE2G1 mRNA,decreases^expression,24865413,Homo sapiens
+Sertraline,D020280,79617-96-2,UBE4B,10277,Sertraline results in decreased expression of UBE4B mRNA,decreases^expression,24865413,Homo sapiens
+Sertraline,D020280,79617-96-2,UBQLN1,29979,Sertraline results in increased expression of UBQLN1 mRNA,increases^expression,24865413,Homo sapiens
+Sertraline,D020280,79617-96-2,UGT2B7,7364,UGT2B7 protein results in increased glucuronidation of and results in increased metabolism of Sertraline,increases^glucuronidation|increases^metabolic processing,15547048,Homo sapiens
+Sertraline,D020280,79617-96-2,VCAM1,7412,Sertraline results in increased expression of VCAM1 protein,increases^expression,15932816,Homo sapiens
+Sertraline,D020280,79617-96-2,VDAC1,7416,Sertraline binds to VDAC1 protein,affects^binding,33124469,Homo sapiens
+Sertraline,D020280,79617-96-2,VDAC1,7416,VDAC1 protein affects the reaction [Sertraline results in decreased phosphorylation of MTOR protein],affects^reaction|decreases^phosphorylation,33124469,Mus musculus
+Sertraline,D020280,79617-96-2,VDAC1,7416,VDAC1 protein affects the reaction [Sertraline results in decreased phosphorylation of RPS6KB1 protein],affects^reaction|decreases^phosphorylation,33124469,Mus musculus
+Sertraline,D020280,79617-96-2,WIPI1,55062,Sertraline results in increased expression of WIPI1 mRNA,increases^expression,15342952|17567588,Homo sapiens
+Sertraline,D020280,79617-96-2,XBP1,7494,Sertraline results in increased splicing of XBP1 mRNA,increases^splicing,24865413,Homo sapiens

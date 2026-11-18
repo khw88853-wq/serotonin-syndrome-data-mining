@@ -1,0 +1,5 @@
+﻿source_file,bytes,sha256,run_time_utc,download_url_record,pathway_id_verified_in_json
+data/CTD_D020280_ixns_20261103222612.csv,36688,9ef20c1bdcd3c5c5a97c054fbfe9637ab54b9551247a0b1a9fdc7aaceab80fc5,2026-11-04T04:19:35.036733+00:00,,not_applicable
+data/CTD_D014147_ixns_20261103223143.csv,22241,0aaf85410480fa2a8ece81ea78baf122ff3e16340717fac1adef8952aeb4f07c,2026-11-04T04:19:35.036733+00:00,,not_applicable
+data/CTD_D003915_ixns_20261103223247.csv,43659,249c5e2b749d19bb41f7191680c17a8c76c40b032f9415d57a346997e5df5b56,2026-11-04T04:19:35.036733+00:00,,not_applicable
+data/referenceEntities.json,33970,f378b78b6c4b9abac7ecd03414fa0809e07e8972307ea6d8fcf3ced3ec386f3c,2026-11-04T04:19:35.036733+00:00,https://reactome.org/ContentService/data/participants/R-HSA-380615/referenceEntities,False

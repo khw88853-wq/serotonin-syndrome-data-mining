@@ -1,0 +1,106 @@
+{
+  "passed": true,
+  "combined_pages": 20,
+  "main_pages": 16,
+  "supplement_pages": 4,
+  "main_copy_sha256": "c09cbe015e31965b32880ef0a2ced0c1d36ba1fe9a47c0a4d1d1ad5bb023855e",
+  "final_pdf_sha256": "b7f5d7b86d80a16c0eba7a5ba8938e5396ad74dfa8bdf75dd9c281ce8feb8e79",
+  "main_copy_matches_prior_english_figure_pdf": true,
+  "all_text_and_page_rendering_match_component_pdfs": true,
+  "figure_checks": [
+    {
+      "page": 6,
+      "image_regions": [
+        {
+          "bbox": [
+            56.9,
+            291.61,
+            538.4,
+            559.36
+          ],
+          "rendered_nonblank": true
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "image_regions": [
+        {
+          "bbox": [
+            56.9,
+            269.77,
+            538.4,
+            473.77
+          ],
+          "rendered_nonblank": true
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "image_regions": [
+        {
+          "bbox": [
+            56.9,
+            81.13,
+            538.4,
+            369.88
+          ],
+          "rendered_nonblank": true
+        },
+        {
+          "bbox": [
+            56.9,
+            105.13,
+            538.4,
+            345.88
+          ],
+          "rendered_nonblank": true
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "image_regions": [
+        {
+          "bbox": [
+            48.0,
+            168.0,
+            547.32,
+            390.77
+          ],
+          "rendered_nonblank": true
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "image_regions": [
+        {
+          "bbox": [
+            48.0,
+            197.0,
+            547.32,
+            529.88
+          ],
+          "rendered_nonblank": true
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "image_regions": [
+        {
+          "bbox": [
+            127.66,
+            198.0,
+            467.66,
+            470.0
+          ],
+          "rendered_nonblank": true
+        }
+      ]
+    }
+  ],
+  "api_calls": 0
+}

@@ -1,0 +1,89 @@
+[
+  {
+    "analysis": "STRING",
+    "file": "string_network.png",
+    "new_file": "experiment\\reproducibility_audit_20261116_01\\string_reexecution\\string_network.png",
+    "exists": true,
+    "original_size": [
+      3000,
+      2400
+    ],
+    "reproduced_size": [
+      3000,
+      2400
+    ],
+    "image_decodes_normally": true,
+    "original_dpi": [
+      299.9994,
+      299.9994
+    ],
+    "reproduced_dpi": [
+      299.9994,
+      299.9994
+    ],
+    "same_pixels": true,
+    "same_metadata": true,
+    "sha256_original": "983c1d96c43b27936f5c20c2364a751e82442ecb3182c747b582d43a5f8ff965",
+    "sha256_reproduced": "983c1d96c43b27936f5c20c2364a751e82442ecb3182c747b582d43a5f8ff965",
+    "same_bytes": true,
+    "difference_reason": "No difference: SHA-256 identical."
+  },
+  {
+    "analysis": "Cross-Database Linking",
+    "file": "gene_evidence_matrix.png",
+    "new_file": "experiment\\reproducibility_audit_20261116_01\\cross_database_reexecution\\gene_evidence_matrix.png",
+    "exists": true,
+    "original_size": [
+      3900,
+      1740
+    ],
+    "reproduced_size": [
+      3900,
+      1740
+    ],
+    "image_decodes_normally": true,
+    "original_dpi": [
+      299.9994,
+      299.9994
+    ],
+    "reproduced_dpi": [
+      299.9994,
+      299.9994
+    ],
+    "same_pixels": true,
+    "same_metadata": true,
+    "sha256_original": "0c2bd9aff210ea4a7f8d2580d7007ad47e9e062e3e54d23b3e52a2b330348f06",
+    "sha256_reproduced": "0c2bd9aff210ea4a7f8d2580d7007ad47e9e062e3e54d23b3e52a2b330348f06",
+    "same_bytes": true,
+    "difference_reason": "No difference: SHA-256 identical."
+  },
+  {
+    "analysis": "Cross-Database Linking",
+    "file": "integrated_network.png",
+    "new_file": "experiment\\reproducibility_audit_20261116_01\\cross_database_reexecution\\integrated_network.png",
+    "exists": true,
+    "original_size": [
+      4500,
+      3000
+    ],
+    "reproduced_size": [
+      4500,
+      3000
+    ],
+    "image_decodes_normally": true,
+    "original_dpi": [
+      299.9994,
+      299.9994
+    ],
+    "reproduced_dpi": [
+      299.9994,
+      299.9994
+    ],
+    "same_pixels": true,
+    "same_metadata": true,
+    "sha256_original": "4fcb552b5fac5f550b846a7f5c2be2704a780afe8b362de74fec40f5e7e21bab",
+    "sha256_reproduced": "4fcb552b5fac5f550b846a7f5c2be2704a780afe8b362de74fec40f5e7e21bab",
+    "same_bytes": true,
+    "difference_reason": "No difference: SHA-256 identical."
+  }
+]

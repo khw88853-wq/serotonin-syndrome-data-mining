@@ -1,0 +1,4 @@
+﻿gene_symbol,uniprot_id,evidence_role,download_url_record,pathway_id_verified_in_json
+ALDH2,P05091,경로 기전 참고; 직접 질환 유전자 근거 아님,https://reactome.org/ContentService/data/participants/R-HSA-380615/referenceEntities,False
+MAOA,P21397,경로 기전 참고; 직접 질환 유전자 근거 아님,https://reactome.org/ContentService/data/participants/R-HSA-380615/referenceEntities,False
+SLC6A4,P31645,경로 기전 참고; 직접 질환 유전자 근거 아님,https://reactome.org/ContentService/data/participants/R-HSA-380615/referenceEntities,False

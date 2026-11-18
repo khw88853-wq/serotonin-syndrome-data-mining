@@ -1,0 +1,85 @@
+{
+  "disease": "Serotonin Syndrome",
+  "disease_id": "MESH:D020230",
+  "endpoint_rows": 13865,
+  "endpoint_unique_gene_symbols": 13865,
+  "endpoint_unique_gene_ids": 13865,
+  "direct_gene_symbols": 0,
+  "inferred_gene_symbols": 13865,
+  "evidence_classes": {
+    "inferred": 13865
+  },
+  "missing_values": {
+    "Gene Symbol": 0,
+    "Gene ID": 0,
+    "Disease Name": 0,
+    "Disease ID": 0,
+    "Direct Evidence": 13865,
+    "Inference Network": 0,
+    "Inference Score": 0,
+    "Reference Count": 0
+  },
+  "exact_duplicate_rows": 0,
+  "symbol_to_multiple_ids": {},
+  "chemical_first": [
+    {
+      "drug": "Sertraline",
+      "chemical_id": "D020280",
+      "chemical_first_evidence_rows": 143,
+      "chemical_first_unique_genes": 109,
+      "endpoint_unique_genes": 13865,
+      "endpoint_overlap": 109,
+      "direct_overlap": 0,
+      "inferred_overlap": 109,
+      "chemical_first_only": 0,
+      "endpoint_only": 13756,
+      "reactome_reference_overlap": 2
+    },
+    {
+      "drug": "Tramadol",
+      "chemical_id": "D014147",
+      "chemical_first_evidence_rows": 21,
+      "chemical_first_unique_genes": 9,
+      "endpoint_unique_genes": 13865,
+      "endpoint_overlap": 9,
+      "direct_overlap": 0,
+      "inferred_overlap": 9,
+      "chemical_first_only": 0,
+      "endpoint_only": 13856,
+      "reactome_reference_overlap": 0
+    },
+    {
+      "drug": "Dextromethorphan",
+      "chemical_id": "D003915",
+      "chemical_first_evidence_rows": 59,
+      "chemical_first_unique_genes": 15,
+      "endpoint_unique_genes": 13865,
+      "endpoint_overlap": 15,
+      "direct_overlap": 0,
+      "inferred_overlap": 15,
+      "chemical_first_only": 0,
+      "endpoint_only": 13850,
+      "reactome_reference_overlap": 0
+    }
+  ],
+  "all_three_genes": [
+    "CYP2D6"
+  ],
+  "reactome_reference_genes": [
+    "ALDH2",
+    "MAOA",
+    "SLC6A4"
+  ],
+  "reactome_pathway_provenance": "download URL record only; no pathway ID in original JSON",
+  "chemical_disease_categories": {
+    "marker/mechanism only": 46,
+    "both": 1,
+    "therapeutic only": 5
+  },
+  "endpoint_species": "No organism column; not independently human-filterable",
+  "inference_circularity": "CTD inferred disease-gene associations can reuse the same chemical-gene and chemical-disease sources; overlap is not independent validation",
+  "input_hashes_unchanged": true,
+  "existing_chemical_first_lists_match": true,
+  "python": "3.14.7",
+  "matplotlib": "3.11.2"
+}

@@ -1,0 +1,84 @@
+{
+  "checked_at_utc": "2026-11-04T04:39:47.087116+00:00",
+  "actual_execution_count": 2,
+  "all_csv_and_png_outputs_identical": true,
+  "file_comparisons": {
+    "chemical_first_endpoint_comparison.csv": {
+      "first_sha256": "7e574874d498e83f3d78ccf722afa249646d7809c3134d32d928485964ab9dd8",
+      "rerun_sha256": "7e574874d498e83f3d78ccf722afa249646d7809c3134d32d928485964ab9dd8",
+      "identical": true
+    },
+    "disease_evidence_counts.png": {
+      "first_sha256": "4a39698ef55176b4394ca7d35f6d5dbed60457b56e61c05c7d9cfb88d499a2a6",
+      "rerun_sha256": "4a39698ef55176b4394ca7d35f6d5dbed60457b56e61c05c7d9cfb88d499a2a6",
+      "identical": true
+    },
+    "drug_gene_counts.png": {
+      "first_sha256": "e85c4a5429f60e4d3a8c4d99fe062a96f5a382cced51bb4d56e441f75ab179a7",
+      "rerun_sha256": "e85c4a5429f60e4d3a8c4d99fe062a96f5a382cced51bb4d56e441f75ab179a7",
+      "identical": true
+    },
+    "endpoint_chemicals.csv": {
+      "first_sha256": "ee4f1f9769b5f7eb68ef306314aa003d1cd85b9b15a4679de2a36475e9960e6d",
+      "rerun_sha256": "ee4f1f9769b5f7eb68ef306314aa003d1cd85b9b15a4679de2a36475e9960e6d",
+      "identical": true
+    },
+    "evidence_classification.csv": {
+      "first_sha256": "d463e97d7a40b1515d82f9363c9b686b74dfcf91c7c538d3fa973490d3ae5757",
+      "rerun_sha256": "d463e97d7a40b1515d82f9363c9b686b74dfcf91c7c538d3fa973490d3ae5757",
+      "identical": true
+    },
+    "indirect_mechanism_candidates.csv": {
+      "first_sha256": "af3a93b562a9b3616a8ea12c6d644db206f7cf2f09fa4c1be611ad871c50ae12",
+      "rerun_sha256": "af3a93b562a9b3616a8ea12c6d644db206f7cf2f09fa4c1be611ad871c50ae12",
+      "identical": true
+    },
+    "input_manifest.csv": {
+      "first_sha256": "b935fe2d86b793fcbf26d8d844da01b0aba5551ec2d10676e166a247a21a6b64",
+      "rerun_sha256": "b935fe2d86b793fcbf26d8d844da01b0aba5551ec2d10676e166a247a21a6b64",
+      "identical": true
+    },
+    "reactome_reference_proteins.csv": {
+      "first_sha256": "77456fa55624684d0c021adb43fe13b4216aa6f10f4b9562c1a0c07336ea22ec",
+      "rerun_sha256": "77456fa55624684d0c021adb43fe13b4216aa6f10f4b9562c1a0c07336ea22ec",
+      "identical": true
+    },
+    "target_drug_disease_evidence.csv": {
+      "first_sha256": "f8777ba7f63fc7d752a487f516ffa85dd99b9be8bdd2483f08af01ba88c5e276",
+      "rerun_sha256": "f8777ba7f63fc7d752a487f516ffa85dd99b9be8bdd2483f08af01ba88c5e276",
+      "identical": true
+    },
+    "target_reactome_overlap.csv": {
+      "first_sha256": "a0be0fc0815f05a2bfc85936e14f5f27ee44f5b1b13df1c6123f749d77b0df7f",
+      "rerun_sha256": "a0be0fc0815f05a2bfc85936e14f5f27ee44f5b1b13df1c6123f749d77b0df7f",
+      "identical": true
+    }
+  },
+  "all_existing_data_and_chemical_first_files_unchanged": true,
+  "protected_existing_file_count": 22,
+  "existing_file_sha256": {
+    "data/CTD_D003915_ixns_20261103223247.csv": "249c5e2b749d19bb41f7191680c17a8c76c40b032f9415d57a346997e5df5b56",
+    "data/CTD_D014147_ixns_20261103223143.csv": "0aaf85410480fa2a8ece81ea78baf122ff3e16340717fac1adef8952aeb4f07c",
+    "data/CTD_D020230_chemicals_20261103232907.csv": "a6cdc7c0bb1945cb7c2d926c67522d35441eb1f575db29daebe0dd8ed03bfa6b",
+    "data/CTD_D020280_ixns_20261103222612.csv": "9ef20c1bdcd3c5c5a97c054fbfe9637ab54b9551247a0b1a9fdc7aaceab80fc5",
+    "data/Participating Molecules [R-HSA-112311].tsv": "c8243182621bb457794711c9691e9fc841a75957d3dbe0fde8153d7434fee771",
+    "data/pubchem_page_index_reference_20261104_a83f.csv": "50dc676c64e13f5cab87be9299819ad0eb6ab43a9ca9b64230ba85720b017285",
+    "data/referenceEntities.json": "f378b78b6c4b9abac7ecd03414fa0809e07e8972307ea6d8fcf3ced3ec386f3c",
+    "data/serotonin_syndrome_identifier_reference_20261104_a83f.csv": "ad459c707259a34347c7bfe698313a4036c9ea903fabc912e1f9eb5eb2ff973d",
+    "experiment/chemical_first_reactome_20261104_01/analyze.py": "4be03955e4c4cd7745cf9bb853c62be549a103957d668022b1f49bc20177bf63",
+    "experiment/chemical_first_reactome_20261104_01/common_gene_counts.png": "385e8e5accd92ef17b1ccdbdce70f4aae407b8ecab0554d210e9037b8f6c5a1c",
+    "experiment/chemical_first_reactome_20261104_01/drug_gene_evidence.csv": "3bacf5c2e7c326b625c86eb3cdebd2b6253749b9e0c5af8fcb59566198cb6bab",
+    "experiment/chemical_first_reactome_20261104_01/drug_genes.csv": "ae3803491333e7d34117264c0fe417f03dbf87d8473f73540e37a04253eff49a",
+    "experiment/chemical_first_reactome_20261104_01/drug_summary.csv": "69e41feb99738bf9d7fb03273b1eb609720c0639b25513c43ec3ea2054c6685d",
+    "experiment/chemical_first_reactome_20261104_01/gene_counts.png": "fc87ea6a7416240510d11705ccfdb23865ce7be81b4ba87b1d9bfb112ca439c6",
+    "experiment/chemical_first_reactome_20261104_01/overlap_summary.csv": "8312144a2cb6d262af08caffe95f45090f730886bfc7836496058e055f83de9b",
+    "experiment/chemical_first_reactome_20261104_01/pairwise_shared_genes.csv": "906a7c157e21b04a5f141f91a45984126ffd960b17b14b7d7231201f3a8f967f",
+    "experiment/chemical_first_reactome_20261104_01/reactome_proteins.csv": "be8af921ddf2cb8fe68ee07d5aa35943d48bfda1e58f82bd68aeb237abe5b396",
+    "experiment/chemical_first_reactome_20261104_01/reactome_shared_genes.csv": "7a8535dbd48c0699c381b1aaaaf019b11f3fbc0cd6c809f7c66410ee158cea06",
+    "experiment/chemical_first_reactome_20261104_01/README.md": "0644abac0970c4b752632c6a06ff16751172fdcb2b62361e187a3d3019adca3d",
+    "experiment/chemical_first_reactome_20261104_01/source_manifest.csv": "234575e58ba1eb3aa7fa2f15378444764b286977962f60c364efd19ff7869398",
+    "experiment/chemical_first_reactome_20261104_01/three_drug_shared_genes.csv": "678f9c6e0e535b1aadf3e96615c60cdc1925a8363ab860872fa8a61956c56b7f",
+    "experiment/chemical_first_reactome_20261104_01/verification.json": "e5ac3ce5530fa8ff66cfa6d991a8618ba418381b3a1d5cff1ab7508c170953f0"
+  },
+  "interpretation": "동일 입력의 계산 재현성 확인이며 독립적인 질환 근거나 생물학적 검증이 아님"
+}

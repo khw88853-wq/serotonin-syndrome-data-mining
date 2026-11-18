@@ -1,0 +1,69 @@
+[
+  {
+    "id": "S1",
+    "title": "DailyMed: SERTRALINE HYDROCHLORIDE tablet, film coated",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b063d0e1-ba5d-3485-e053-2a95a90a80c8",
+    "label_updated": "2020-09-28",
+    "sections": [
+      "5.2 Serotonin Syndrome",
+      "5.4 Activation of Mania or Hypomania",
+      "7.1 Clinically Significant Drug Interactions"
+    ],
+    "facts_for_review": [
+      "Serotonin syndrome may include agitation, hallucinations, delirium and coma alongside autonomic and neuromuscular findings.",
+      "Sertraline is an SSRI with psychiatric treatment indications; treatment indications and acute drug-related mental status changes are different concepts.",
+      "The label warns about serotonergic co-medications and mania/hypomania activation.",
+      "Sertraline inhibits CYP2D6; dextromethorphan is listed as an example substrate. Substrate exposure may increase."
+    ],
+    "max_report_paraphrase_words": 170,
+    "http_status": 200,
+    "resolved_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b063d0e1-ba5d-3485-e053-2a95a90a80c8",
+    "retrieved_at_utc": "2026-11-04T05:20:30.394375+00:00",
+    "raw_sha256": "fb2cc175e3180bc5da5b6a693a1344dddb1af36f4c6e9b4a10ac747da44cba03",
+    "full_text_path": "S1.txt"
+  },
+  {
+    "id": "S2",
+    "title": "DailyMed: TRAMADOL HYDROCHLORIDE tablet",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=502297e7-8ecd-3315-e054-00144ff8d46c",
+    "label_updated": "2015-05-22",
+    "sections": [
+      "Clinical Pharmacology: Metabolism",
+      "Special Populations",
+      "Warnings: Serotonin Syndrome Risk",
+      "Precautions: Drug Interactions"
+    ],
+    "facts_for_review": [
+      "CYP2D6 contributes to formation of active O-desmethyltramadol (M1). Reduced enzyme activity or inhibition may affect parent and metabolite differently.",
+      "The label describes different parent/M1 exposure in poor metabolizers, and altered disposition with renal or hepatic impairment and older age. Do not quote prevalence or PK estimates.",
+      "The label warns about serotonin syndrome with serotonergic co-medications and impaired tramadol metabolism.",
+      "These historical label sections supply background context, not a quantitative prediction for this project or proof of interaction synergy."
+    ],
+    "max_report_paraphrase_words": 170,
+    "http_status": 200,
+    "resolved_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=502297e7-8ecd-3315-e054-00144ff8d46c",
+    "retrieved_at_utc": "2026-11-04T05:20:31.967838+00:00",
+    "raw_sha256": "7afcb6c6b4eae27ff12a6332ee6668433255704052f1a269aac7ffa00a3d392d",
+    "full_text_path": "S2.txt"
+  },
+  {
+    "id": "API_SPEC",
+    "title": "Upstage Solar Pro 4 model specifications",
+    "url": "https://console.upstage.ai/docs/models/solar-pro-4",
+    "http_status": 200,
+    "resolved_url": "https://console.upstage.ai/docs/models/solar-pro-4",
+    "retrieved_at_utc": "2026-11-04T05:20:32.215994+00:00",
+    "raw_sha256": "dccfacf0c6ac9845319d3355884f09737eec400e9d511b103540cadd267cedd6",
+    "full_text_path": "API_SPEC.txt"
+  },
+  {
+    "id": "API_TOKENS",
+    "title": "Upstage counting tokens",
+    "url": "https://console.upstage.ai/docs/guides/counting-tokens",
+    "http_status": 200,
+    "resolved_url": "https://console.upstage.ai/docs/guides/counting-tokens",
+    "retrieved_at_utc": "2026-11-04T05:20:32.312859+00:00",
+    "raw_sha256": "261e881aa85a0dce7989971acf1a1a843009a28c65ed406cb2fed95fe877ec2f",
+    "full_text_path": "API_TOKENS.txt"
+  }
+]

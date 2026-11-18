@@ -1,0 +1,5 @@
+﻿gene_symbol,ctd_gene_id,uniprot_from_local_reactome,string_id,identifier_link_method
+MAOA,4128,P21397,9606.ENSP00000340684,exact representative gene symbol; human CTD chemical-gene/STRING; endpoint organism not supplied
+ALDH2,217,P05091,9606.ENSP00000261733,exact representative gene symbol; human CTD chemical-gene/STRING; endpoint organism not supplied
+SLC6A4,6532,P31645,9606.ENSP00000261707,exact representative gene symbol; human CTD chemical-gene/STRING; endpoint organism not supplied
+CYP2D6,1565,,9606.ENSP00000496150,exact representative gene symbol; human CTD chemical-gene/STRING; endpoint organism not supplied

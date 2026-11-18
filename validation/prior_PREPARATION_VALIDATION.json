@@ -1,0 +1,39 @@
+{
+  "prepared_folder_name": "github_submission_20261116_01",
+  "all_required_inputs_present": true,
+  "required_input_count": 10,
+  "all_five_analyses_executed": true,
+  "all_compared_csv_content_equal": true,
+  "all_compared_png_bytes_equal": true,
+  "all_compared_png_pixels_equal": true,
+  "CSV_comparison_count": 28,
+  "PNG_comparison_count": 12,
+  "offline_hooks_active": true,
+  "blocked_operations": [],
+  "original_project_reads_prohibited_during_child_analyses": true,
+  "privacy_screen_passed": true,
+  "report_pdf_pages": {
+    "report/main_report_solar_pro4_preserved.pdf": 16,
+    "report/supplementary_analysis_codex.pdf": 3
+  },
+  "main_report_authorship": "Solar Pro4 original prose; prior Codex English figure replacement",
+  "supplement_authorship": "Codex, not Solar Pro4",
+  "reports_byte_identical_to_source": true,
+  "raw_biological_inputs_byte_identical": true,
+  "original_files_protected": 702,
+  "original_files_unchanged": true,
+  "changed_original_files": [],
+  "API_calls": 0,
+  "package_installations": 0,
+  "git_commands_run": 0,
+  "GitHub_uploaded": false,
+  "remaining_limits": [
+    "Reference-assisted rather than raw-only full bootstrap",
+    "Reactome official snapshot/release unavailable; prior web facts are replayed",
+    "Legacy endpoint plots require Windows Malgun Gothic",
+    "Reports do not incorporate every new STRING/cross-database result; updated Solar final report outstanding",
+    "Remote manually uploaded repository not inspected"
+  ],
+  "prepared_analyses_code_byte_identical_to_source": true,
+  "legacy_endpoint_output_path_issue_resolved_without_analysis_code_change": true
+}

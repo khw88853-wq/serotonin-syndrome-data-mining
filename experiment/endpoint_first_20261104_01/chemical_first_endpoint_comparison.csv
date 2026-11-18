@@ -1,0 +1,4 @@
+﻿drug,chemical_id,chemical_first_selected_rows,chemical_first_unique_genes,endpoint_start_disease,endpoint_direct_evidence,endpoint_reference_count,indirect_candidate_gene_count,matches_existing_chemical_first,joined_relationships,is_direct_gene_disease_evidence,is_independent_validation
+Sertraline,D020280,143,109,MESH:D020230,marker/mechanism,6,109,True,질환-화학물질과 화학물질-유전자 관계를 Chemical ID로 연결,False,False
+Tramadol,D014147,21,9,MESH:D020230,marker/mechanism,3,9,True,질환-화학물질과 화학물질-유전자 관계를 Chemical ID로 연결,False,False
+Dextromethorphan,D003915,59,15,MESH:D020230,marker/mechanism,1,15,True,질환-화학물질과 화학물질-유전자 관계를 Chemical ID로 연결,False,False

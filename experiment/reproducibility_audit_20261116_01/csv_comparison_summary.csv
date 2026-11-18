@@ -1,0 +1,7 @@
+﻿analysis,file,original_rows,reproduced_rows,same_headers,same_ordered_content,same_bytes
+STRING,interactions.csv,3,3,True,True,True
+STRING,proteins.csv,4,4,True,True,True
+Cross-Database Linking,gene_evidence_matrix.csv,4,4,True,True,True
+Cross-Database Linking,identifier_links.csv,4,4,True,True,True
+Cross-Database Linking,network_edges.csv,18,18,True,True,True
+Cross-Database Linking,relation_evidence.csv,68,68,True,True,True

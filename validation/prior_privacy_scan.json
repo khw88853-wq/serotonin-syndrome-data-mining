@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "issues": [],
+  "email_pattern_candidate_paths": [],
+  "secret_values_printed": false,
+  "absolute_user_paths_in_text_found": false,
+  "report_DOCX_excluded_for_personal_metadata": true,
+  "scope": "Selected text/binary files, known key and common token/private-key patterns; PDF text/metadata checked during initial preparation. No guarantee about every possible name/identifier."
+}

@@ -1,0 +1,9 @@
+﻿drug_a,drug_b,gene_symbol
+Sertraline,Tramadol,CASP3
+Sertraline,Tramadol,CYP2D6
+Sertraline,Dextromethorphan,CYP2C19
+Sertraline,Dextromethorphan,CYP2D6
+Sertraline,Dextromethorphan,CYP3A4
+Sertraline,Dextromethorphan,KCNH2
+Sertraline,Dextromethorphan,TNF
+Tramadol,Dextromethorphan,CYP2D6

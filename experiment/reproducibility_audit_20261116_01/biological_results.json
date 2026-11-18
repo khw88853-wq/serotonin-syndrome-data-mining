@@ -1,0 +1,34 @@
+{
+  "STRING": {
+    "rows": 3,
+    "connections": [
+      {
+        "a": "SLC6A4",
+        "b": "MAOA",
+        "score": "0.938"
+      },
+      {
+        "a": "ALDH2",
+        "b": "MAOA",
+        "score": "0.969"
+      },
+      {
+        "a": "MAOA",
+        "b": "CYP2D6",
+        "score": "0.961"
+      }
+    ]
+  },
+  "Cross-Database Linking": {
+    "aggregated_relations": 18,
+    "evidence_records": 68,
+    "types": {
+      "chemical_gene": 5,
+      "chemical_disease": 3,
+      "inferred_gene_disease": 4,
+      "pathway_participation": 3,
+      "string_functional_association": 3
+    },
+    "score_columns_kept_separate": true
+  }
+}

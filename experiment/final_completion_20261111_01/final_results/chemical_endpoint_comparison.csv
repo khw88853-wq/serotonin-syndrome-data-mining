@@ -1,0 +1,4 @@
+﻿drug,chemical_id,chemical_first_evidence_rows,chemical_first_unique_genes,endpoint_unique_genes,endpoint_overlap,direct_overlap,inferred_overlap,chemical_first_only,endpoint_only,reactome_reference_overlap
+Sertraline,D020280,143,109,13865,109,0,109,0,13756,2
+Tramadol,D014147,21,9,13865,9,0,9,0,13856,0
+Dextromethorphan,D003915,59,15,13865,15,0,15,0,13850,0

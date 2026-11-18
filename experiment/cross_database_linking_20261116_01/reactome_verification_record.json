@@ -1,0 +1,35 @@
+{
+  "pathway_id": "R-HSA-380615",
+  "pathway_name": "Serotonin clearance from the synaptic cleft",
+  "species": "Homo sapiens",
+  "prior_verification_date": "2026-11-16",
+  "verification_basis": "Official Reactome web pages inspected in the preceding conversation; no web/API calls in this script",
+  "local_official_response_snapshot_available": false,
+  "local_json_contains_pathway_id": false,
+  "database_release": null,
+  "pathway_revision": null,
+  "pathway_url": "https://reactome.org/content/detail/R-HSA-380615",
+  "proteins": [
+    {
+      "gene": "MAOA",
+      "uniprot": "P21397",
+      "protein_url": "https://reactome.org/content/detail/R-HSA-141183",
+      "reaction_url": "https://reactome.org/content/detail/R-HSA-141186",
+      "membership": "via R-HSA-380612 Metabolism of serotonin and MAOA:FAD catalyst complex R-HSA-141332"
+    },
+    {
+      "gene": "ALDH2",
+      "uniprot": "P05091",
+      "protein_url": "https://reactome.org/content/detail/R-HSA-71718",
+      "reaction_url": "https://reactome.org/content/detail/R-HSA-380608",
+      "membership": "via R-HSA-380612 Metabolism of serotonin and ALDH2 tetramer R-HSA-71721"
+    },
+    {
+      "gene": "SLC6A4",
+      "uniprot": "P31645",
+      "protein_url": "https://reactome.org/content/detail/R-HSA-444015",
+      "reaction_url": "https://reactome.org/content/detail/R-HSA-444008",
+      "membership": "catalyst of the transport reaction directly listed within R-HSA-380615"
+    }
+  ]
+}

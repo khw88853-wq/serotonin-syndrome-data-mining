@@ -1,0 +1,11 @@
+{
+  "python": "3.14.7",
+  "python_executable": "USER_HOME\\miniforge3\\python.exe",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "packages": {
+    "matplotlib": "3.11.2",
+    "numpy": "2.5.3",
+    "Pillow": "12.3.0"
+  },
+  "package_installation_performed": false
+}

@@ -1,0 +1,33 @@
+# Never commit credentials, environments or runtime dependencies
+.env
+.env.*
+*.key
+*.pem
+*.pfx
+*.p12
+auth.json
+credentials.json
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.cache/
+matplotlib_cache/
+runtime/
+.aws/
+.codex/
+.agents/
+# Generated repeats and preparation archives
+experiment/reproduced*/
+experiment/.submission_validation*/
+experiment/endpoint_first_20261104_01/reproduced_*/
+raw_only_project/
+string_reexecution/
+cross_database_reexecution/
+page_previews/
+page_review/
+*.zip
+*.tmp
+*.bak
+~$*

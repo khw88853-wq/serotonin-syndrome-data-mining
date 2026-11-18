@@ -1,0 +1,65 @@
+{
+  "passed": true,
+  "python": "3.14.7",
+  "matplotlib": "3.11.2",
+  "gene_count": 4,
+  "drug_count": 3,
+  "disease_count": 1,
+  "pathway_count": 1,
+  "node_count": 9,
+  "aggregated_edge_count": 18,
+  "edge_counts_by_type": {
+    "chemical_gene": 5,
+    "chemical_disease": 3,
+    "inferred_gene_disease": 4,
+    "pathway_participation": 3,
+    "string_functional_association": 3
+  },
+  "evidence_record_count": 68,
+  "evidence_records_by_type": {
+    "chemical_gene": 55,
+    "chemical_disease": 3,
+    "inferred_gene_disease": 4,
+    "pathway_participation": 3,
+    "string_functional_association": 3
+  },
+  "chemical_first_counts": {
+    "Sertraline": 109,
+    "Tramadol": 9,
+    "Dextromethorphan": 15
+  },
+  "strict_chemical_first_reactome_string_common_genes": [
+    "MAOA",
+    "SLC6A4"
+  ],
+  "including_ctd_inferred_endpoint_common_genes": [
+    "ALDH2",
+    "MAOA",
+    "SLC6A4"
+  ],
+  "all_four_endpoint_genes_inferred_only": true,
+  "endpoint_species_not_provided": true,
+  "ctd_and_string_scores_separate_not_added": true,
+  "string_tsv_and_processed_records_match": true,
+  "reactome_local_official_response_snapshot": false,
+  "reactome_membership_basis": "prior conversation official-web verification plus local protein reference records; not independently re-fetched",
+  "network_api_calls": 0,
+  "protected_file_count": 624,
+  "all_protected_files_unchanged": true,
+  "input_hashes_unchanged": true,
+  "analysis_code_sha256": "0755d6b24a0991dd432393395246377c1167d95b6c34fe112fd54435b17f1611",
+  "output_sha256": {
+    "analyze.py": "0755d6b24a0991dd432393395246377c1167d95b6c34fe112fd54435b17f1611",
+    "gene_evidence_matrix.csv": "4eccc87644f3ebd4fde47fd2945bbea3775e5e70be3aac14cf0e4a4641acf939",
+    "gene_evidence_matrix.png": "0c2bd9aff210ea4a7f8d2580d7007ad47e9e062e3e54d23b3e52a2b330348f06",
+    "identifier_links.csv": "c0bccc8822f481cd9c624dc92729d168d0befbad0aaa314684d02d66783e9bf3",
+    "integrated_network.png": "4fcb552b5fac5f550b846a7f5c2be2704a780afe8b362de74fec40f5e7e21bab",
+    "network_edges.csv": "1ab2fc0dc3d5907292015629b92a49b056a93648dc38ed1a3a4db0e46e0531ba",
+    "reactome_verification_record.json": "fbe4edcd8c82799f11a21d0dbee9df8173f146907f72cb5356f9830e7050ca33",
+    "README.md": "bdc74e1f0909d53dcb0b3c14543aa30eb77736dc2aea4a61ca6853d3d7bc5727",
+    "relation_evidence.csv": "d5d7e5d3eb47b133220e1052b9859d873050f98c231874f9e271ae62a7e7ff39",
+    "requirements.txt": "12e3d3c71d6161926b7ce4fac2ca20ff83fc55bc2721c53dd002d084c6c532db",
+    "source_manifest.json": "f2fe07cb656e040af07831ce4c74f13c481af20d080d0d2c86f35c826345f1ef"
+  },
+  "prepared_copy_note": "Referenced output hashes reconciled after privacy-only path sanitization; historical scientific results unchanged."
+}

@@ -1,0 +1,128 @@
+Chemical Name,Chemical ID,CAS RN,Gene Symbol,Gene ID,Interaction,Interaction Actions,References,Organisms
+Tramadol,D014147,27203-92-5,ADRA1A,148,Tramadol results in increased expression of ADRA1A protein,increases^expression,15464068,Rattus norvegicus
+Tramadol,D014147,27203-92-5,AGER,177,Rosmarinic Acid inhibits the reaction [Tramadol results in increased expression of AGER mRNA],decreases^reaction|increases^expression,39848458,Rattus norvegicus
+Tramadol,D014147,27203-92-5,AGER,177,Tramadol results in increased expression of AGER mRNA,increases^expression,39848458,Rattus norvegicus
+Tramadol,D014147,27203-92-5,ALPL,249,Tramadol results in increased expression of ALPL protein,increases^expression,31618080,Rattus norvegicus
+Tramadol,D014147,27203-92-5,ALPL,249,Vitamin E inhibits the reaction [Tramadol results in increased expression of ALPL protein],decreases^reaction|increases^expression,31618080,Rattus norvegicus
+Tramadol,D014147,27203-92-5,ATF4,468,Rosmarinic Acid inhibits the reaction [Tramadol results in increased expression of ATF4 mRNA],decreases^reaction|increases^expression,39848458,Rattus norvegicus
+Tramadol,D014147,27203-92-5,ATF4,468,Tramadol results in increased expression of ATF4 mRNA,increases^expression,39848458,Rattus norvegicus
+Tramadol,D014147,27203-92-5,BAX,581,Rosmarinic Acid inhibits the reaction [Tramadol results in increased expression of BAX mRNA],decreases^reaction|increases^expression,39848458,Rattus norvegicus
+Tramadol,D014147,27203-92-5,BAX,581,Rosmarinic Acid inhibits the reaction [Tramadol results in increased expression of BAX protein],decreases^reaction|increases^expression,39848458,Rattus norvegicus
+Tramadol,D014147,27203-92-5,BAX,581,Tramadol results in increased expression of BAX mRNA,increases^expression,39848458,Rattus norvegicus
+Tramadol,D014147,27203-92-5,BAX,581,Tramadol results in increased expression of BAX protein,increases^expression,25550769|39848458,Rattus norvegicus
+Tramadol,D014147,27203-92-5,BCHE,590,Tramadol results in decreased activity of BCHE protein,decreases^activity,28689766,Rattus norvegicus
+Tramadol,D014147,27203-92-5,BCL2,596,Rosmarinic Acid inhibits the reaction [Tramadol results in decreased expression of BCL2 mRNA],decreases^expression|decreases^reaction,39848458,Rattus norvegicus
+Tramadol,D014147,27203-92-5,BCL2,596,Rosmarinic Acid inhibits the reaction [Tramadol results in decreased expression of BCL2 protein],decreases^expression|decreases^reaction,39848458,Rattus norvegicus
+Tramadol,D014147,27203-92-5,BCL2,596,Tramadol results in decreased expression of BCL2 mRNA,decreases^expression,39848458,Rattus norvegicus
+Tramadol,D014147,27203-92-5,BCL2,596,Tramadol results in decreased expression of BCL2 protein,decreases^expression,39848458,Rattus norvegicus
+Tramadol,D014147,27203-92-5,BCL2L1,598,Rosmarinic Acid inhibits the reaction [Tramadol results in decreased expression of BCL2L1 mRNA],decreases^expression|decreases^reaction,39848458,Rattus norvegicus
+Tramadol,D014147,27203-92-5,BCL2L1,598,Rosmarinic Acid inhibits the reaction [Tramadol results in decreased expression of BCL2L1 protein],decreases^expression|decreases^reaction,39848458,Rattus norvegicus
+Tramadol,D014147,27203-92-5,BCL2L1,598,Tramadol results in decreased expression of BCL2L1 mRNA,decreases^expression,39848458,Rattus norvegicus
+Tramadol,D014147,27203-92-5,BCL2L1,598,Tramadol results in decreased expression of BCL2L1 protein,decreases^expression,39848458,Rattus norvegicus
+Tramadol,D014147,27203-92-5,CASP3,836,Rosmarinic Acid inhibits the reaction [Tramadol results in increased expression of CASP3 mRNA],decreases^reaction|increases^expression,39848458,Rattus norvegicus
+Tramadol,D014147,27203-92-5,CASP3,836,Rosmarinic Acid inhibits the reaction [Tramadol results in increased expression of CASP3 protein],decreases^reaction|increases^expression,39848458,Rattus norvegicus
+Tramadol,D014147,27203-92-5,CASP3,836,Tramadol affects the activity of CASP3 protein,affects^activity,27317026,Homo sapiens
+Tramadol,D014147,27203-92-5,CASP3,836,Tramadol results in decreased activity of CASP3 protein,decreases^activity,28499616,Rattus norvegicus
+Tramadol,D014147,27203-92-5,CASP3,836,Tramadol results in increased expression of CASP3 mRNA,increases^expression,39848458,Rattus norvegicus
+Tramadol,D014147,27203-92-5,CASP3,836,Tramadol results in increased expression of CASP3 protein,increases^expression,31618080|39848458,Rattus norvegicus
+Tramadol,D014147,27203-92-5,CASP3,836,Vitamin E inhibits the reaction [Tramadol results in increased expression of CASP3 protein],decreases^reaction|increases^expression,31618080,Rattus norvegicus
+Tramadol,D014147,27203-92-5,CAT,847,Tramadol deficiency inhibits the reaction [Tramadol results in increased expression of CAT mRNA],decreases^reaction|increases^expression,25550769,Rattus norvegicus
+Tramadol,D014147,27203-92-5,CAT,847,Tramadol results in decreased expression of CAT mRNA,decreases^expression,25550769,Rattus norvegicus
+Tramadol,D014147,27203-92-5,CAT,847,Tramadol results in decreased expression of CAT protein,decreases^expression,31618080,Rattus norvegicus
+Tramadol,D014147,27203-92-5,CKB,1152,Ethanol promotes the reaction [Tramadol results in increased expression of [CKM protein binds to CKB protein]],affects^binding|increases^expression|increases^reaction,33645892,Rattus norvegicus
+Tramadol,D014147,27203-92-5,CKB,1152,Tramadol promotes the reaction [Ethanol results in increased expression of [CKM protein binds to CKB protein]],affects^binding|increases^expression|increases^reaction,33645892,Rattus norvegicus
+Tramadol,D014147,27203-92-5,CKB,1152,Tramadol results in decreased expression of CKB mRNA,decreases^expression,27317026,Homo sapiens
+Tramadol,D014147,27203-92-5,CKB,1152,Tramadol results in increased expression of [CKM protein binds to CKB protein],affects^binding|increases^expression,33645892,Rattus norvegicus
+Tramadol,D014147,27203-92-5,CKM,1158,Ethanol promotes the reaction [Tramadol results in increased expression of [CKM protein binds to CKB protein]],affects^binding|increases^expression|increases^reaction,33645892,Rattus norvegicus
+Tramadol,D014147,27203-92-5,CKM,1158,Tramadol promotes the reaction [Ethanol results in increased expression of [CKM protein binds to CKB protein]],affects^binding|increases^expression|increases^reaction,33645892,Rattus norvegicus
+Tramadol,D014147,27203-92-5,CKM,1158,Tramadol results in increased expression of [CKM protein binds to CKB protein],affects^binding|increases^expression,33645892,Rattus norvegicus
+Tramadol,D014147,27203-92-5,CYP17A1,1586,Tramadol results in decreased activity of CYP17A1 protein,decreases^activity,29100959,Homo sapiens
+O-demethyltramadol,C080580,,CYP2D6,1565,CYP2D6 gene mutant form results in increased chemical synthesis of O-demethyltramadol,increases^chemical synthesis,18204346,Homo sapiens
+O-demethyltramadol,C080580,,CYP2D6,1565,CYP2D6 protein results in increased chemical synthesis of O-demethyltramadol,increases^chemical synthesis,29555325,Homo sapiens
+O-demethyltramadol,C080580,,CYP2D6,1565,[CYP2D6 protein results in increased metabolism of and results in increased activity of Tramadol] which results in increased chemical synthesis of O-demethyltramadol,increases^activity|increases^chemical synthesis|increases^metabolic processing,18204346,Homo sapiens
+Tramadol,D014147,27203-92-5,CYP2D6,1565,CYP2D6 affects the susceptibility to Tramadol,affects^response to substance,31173123,Homo sapiens
+Tramadol,D014147,27203-92-5,CYP2D6,1565,CYP2D6 gene mutant form affects the metabolism of Tramadol,affects^metabolic processing,12191703,Homo sapiens
+Tramadol,D014147,27203-92-5,CYP2D6,1565,CYP2D6 gene mutant form results in increased metabolism of Tramadol,increases^metabolic processing,18204346,Homo sapiens
+Tramadol,D014147,27203-92-5,CYP2D6,1565,CYP2D6 gene mutant form results in increased susceptibility to Tramadol,increases^response to substance,18204346,Homo sapiens
+Tramadol,D014147,27203-92-5,CYP2D6,1565,CYP2D6 gene polymorphism affects the metabolism of and affects the susceptibility to Tramadol,affects^metabolic processing|affects^response to substance,29555325,Homo sapiens
+Tramadol,D014147,27203-92-5,CYP2D6,1565,CYP2D6 gene polymorphism affects the metabolism of Tramadol,affects^metabolic processing,17570739|18520597,Homo sapiens
+Tramadol,D014147,27203-92-5,CYP2D6,1565,CYP2D6 gene polymorphism affects the susceptibility to Tramadol,affects^response to substance,16497087,Homo sapiens
+Tramadol,D014147,27203-92-5,CYP2D6,1565,CYP2D6 gene polymorphism results in decreased susceptibility to Tramadol,decreases^response to substance,16960721,Homo sapiens
+Tramadol,D014147,27203-92-5,CYP2D6,1565,CYP2D6 protein affects the methylation of Tramadol,affects^methylation,12893130,Mus musculus
+Tramadol,D014147,27203-92-5,CYP2D6,1565,CYP2D6 protein affects the susceptibility to Tramadol,affects^response to substance,16960721,Homo sapiens
+Tramadol,D014147,27203-92-5,CYP2D6,1565,CYP2D6 protein results in decreased methylation of Tramadol,decreases^methylation,14624403|17361124|17470523,Homo sapiens
+Tramadol,D014147,27203-92-5,CYP2D6,1565,CYP2D6 protein results in increased metabolism of and results in increased activity of Tramadol,increases^activity|increases^metabolic processing,18204346,Homo sapiens
+Tramadol,D014147,27203-92-5,CYP2D6,1565,[CYP2D6 protein results in increased metabolism of and results in increased activity of Tramadol] which results in increased chemical synthesis of O-demethyltramadol,increases^activity|increases^chemical synthesis|increases^metabolic processing,18204346,Homo sapiens
+Tramadol,D014147,27203-92-5,CYP2D6,1565,CYP2D6 protein results in increased metabolism of Tramadol,increases^metabolic processing,18520597|18713907|29555325,Homo sapiens
+Tramadol,D014147,27203-92-5,CYP3A4,1576,CYP3A4 protein results in increased metabolism of Tramadol,increases^metabolic processing,20305307,
+Tramadol,D014147,27203-92-5,DES,1674,Tramadol promotes the reaction [Ethanol results in increased expression of DES protein],increases^expression|increases^reaction,33645892,Rattus norvegicus
+Tramadol,D014147,27203-92-5,DRD2,1813,Tramadol results in increased expression of DRD2 protein,increases^expression,15464068,Rattus norvegicus
+Tramadol,D014147,27203-92-5,DRD3,1814,Tramadol results in increased expression of DRD3 protein,increases^expression,15464068,Rattus norvegicus
+Tramadol,D014147,27203-92-5,EIF2AK3,9451,Rosmarinic Acid inhibits the reaction [Tramadol results in increased expression of EIF2AK3 mRNA],decreases^reaction|increases^expression,39848458,Rattus norvegicus
+Tramadol,D014147,27203-92-5,EIF2AK3,9451,Tramadol results in increased expression of EIF2AK3 mRNA,increases^expression,39848458,Rattus norvegicus
+Tramadol,D014147,27203-92-5,EIF2S1,1965,Rosmarinic Acid inhibits the reaction [Tramadol results in increased expression of EIF2S1 mRNA],decreases^reaction|increases^expression,39848458,Rattus norvegicus
+Tramadol,D014147,27203-92-5,EIF2S1,1965,Tramadol results in increased expression of EIF2S1 mRNA,increases^expression,39848458,Rattus norvegicus
+Tramadol,D014147,27203-92-5,GJA1,2697,Tramadol promotes the reaction [Ethanol results in increased expression of GJA1 protein],increases^expression|increases^reaction,33645892,Rattus norvegicus
+Tramadol,D014147,27203-92-5,GOT1,2805,Tramadol results in increased expression of GOT1 protein,increases^expression,31618080,Rattus norvegicus
+Tramadol,D014147,27203-92-5,GOT1,2805,Vitamin E inhibits the reaction [Tramadol results in increased expression of GOT1 protein],decreases^reaction|increases^expression,31618080,Rattus norvegicus
+Tramadol,D014147,27203-92-5,GPT,2875,Rosmarinic Acid inhibits the reaction [Tramadol results in increased activity of GPT protein],decreases^reaction|increases^activity,39848458,Rattus norvegicus
+Tramadol,D014147,27203-92-5,GPT,2875,Tramadol results in increased activity of GPT protein,increases^activity,28689766|39848458,Rattus norvegicus
+Tramadol,D014147,27203-92-5,GPT,2875,Tramadol results in increased expression of GPT protein,increases^expression,31618080,Rattus norvegicus
+Tramadol,D014147,27203-92-5,GPT,2875,Vitamin E inhibits the reaction [Tramadol results in increased expression of GPT protein],decreases^reaction|increases^expression,31618080,Rattus norvegicus
+Tramadol,D014147,27203-92-5,HAVCR1,26762,Rosmarinic Acid inhibits the reaction [Tramadol results in increased expression of HAVCR1 protein],decreases^reaction|increases^expression,39848458,Rattus norvegicus
+Tramadol,D014147,27203-92-5,HAVCR1,26762,Tramadol results in increased expression of HAVCR1 protein,increases^expression,39848458,Rattus norvegicus
+Tramadol,D014147,27203-92-5,HTR2A,3356,Ketanserin inhibits the reaction [Tramadol results in increased activity of HTR2A protein],decreases^reaction|increases^activity,18417104,Rattus norvegicus
+Tramadol,D014147,27203-92-5,HTR2A,3356,Tramadol results in increased activity of HTR2A protein,increases^activity,18417104,Rattus norvegicus
+Tramadol,D014147,27203-92-5,HTR2A,3356,Tramadol results in increased expression of HTR2A mRNA,increases^expression,18417104,Rattus norvegicus
+Tramadol,D014147,27203-92-5,IFNG,3458,Tramadol promotes the reaction [Ethanol results in increased expression of IFNG protein],increases^expression|increases^reaction,33645892,Rattus norvegicus
+Tramadol,D014147,27203-92-5,IL1B,3553,Rosmarinic Acid inhibits the reaction [Tramadol results in increased expression of IL1B mRNA],decreases^reaction|increases^expression,39848458,Rattus norvegicus
+Tramadol,D014147,27203-92-5,IL1B,3553,Rosmarinic Acid inhibits the reaction [Tramadol results in increased expression of IL1B protein],decreases^reaction|increases^expression,39848458,Rattus norvegicus
+Tramadol,D014147,27203-92-5,IL1B,3553,Tramadol results in increased expression of IL1B mRNA,increases^expression,39848458,Rattus norvegicus
+Tramadol,D014147,27203-92-5,IL1B,3553,Tramadol results in increased expression of IL1B protein,increases^expression,39848458,Rattus norvegicus
+Tramadol,D014147,27203-92-5,LDHA,3939,Tramadol results in decreased expression of LDHA mRNA,decreases^expression,27317026,Homo sapiens
+Tramadol,D014147,27203-92-5,NDUFS1,4719,Tramadol results in decreased expression of NDUFS1 mRNA,decreases^expression,27317026,Homo sapiens
+Tramadol,D014147,27203-92-5,NFKB1,4790,Rosmarinic Acid inhibits the reaction [Tramadol results in increased expression of NFKB1 mRNA],decreases^reaction|increases^expression,39848458,Rattus norvegicus
+Tramadol,D014147,27203-92-5,NFKB1,4790,Tramadol results in increased expression of NFKB1 mRNA,increases^expression,39848458,Rattus norvegicus
+Tramadol,D014147,27203-92-5,NLRP3,114548,Rosmarinic Acid inhibits the reaction [Tramadol results in increased expression of NLRP3 mRNA],decreases^reaction|increases^expression,39848458,Rattus norvegicus
+Tramadol,D014147,27203-92-5,NLRP3,114548,Tramadol results in increased expression of NLRP3 mRNA,increases^expression,39848458,Rattus norvegicus
+Tramadol,D014147,27203-92-5,NPHS1,4868,Rosmarinic Acid inhibits the reaction [Tramadol results in decreased expression of NPHS1 protein],decreases^expression|decreases^reaction,39848458,Rattus norvegicus
+Tramadol,D014147,27203-92-5,NPHS1,4868,Tramadol results in decreased expression of NPHS1 protein,decreases^expression,39848458,Rattus norvegicus
+Tramadol,D014147,27203-92-5,OPRD1,4985,Tramadol binds to OPRD1 protein,affects^binding,7562497,Rattus norvegicus
+Tramadol,D014147,27203-92-5,OPRD1,4985,[Tramadol binds to OPRD1 protein] which results in decreased uptake of Norepinephrine,affects^binding|decreases^uptake,7562497,Rattus norvegicus
+Tramadol,D014147,27203-92-5,OPRD1,4985,[Tramadol binds to OPRD1 protein] which results in decreased uptake of Serotonin,affects^binding|decreases^uptake,7562497,Rattus norvegicus
+Tramadol,D014147,27203-92-5,OPRK1,4986,Tramadol binds to OPRK1 protein,affects^binding,7562497,Rattus norvegicus
+Tramadol,D014147,27203-92-5,OPRK1,4986,[Tramadol binds to OPRK1 protein] which results in decreased uptake of Norepinephrine,affects^binding|decreases^uptake,7562497,Rattus norvegicus
+Tramadol,D014147,27203-92-5,OPRK1,4986,[Tramadol binds to OPRK1 protein] which results in decreased uptake of Serotonin,affects^binding|decreases^uptake,7562497,Rattus norvegicus
+Tramadol,D014147,27203-92-5,OPRM1,4988,Tramadol binds to OPRM1 protein,affects^binding,7562497,Rattus norvegicus
+Tramadol,D014147,27203-92-5,OPRM1,4988,[Tramadol binds to OPRM1 protein] which results in decreased uptake of Norepinephrine,affects^binding|decreases^uptake,7562497,Rattus norvegicus
+Tramadol,D014147,27203-92-5,OPRM1,4988,[Tramadol binds to OPRM1 protein] which results in decreased uptake of Serotonin,affects^binding|decreases^uptake,7562497,Rattus norvegicus
+Tramadol,D014147,27203-92-5,PARP1,142,Rosmarinic Acid inhibits the reaction [Tramadol results in increased expression of PARP1 mRNA],decreases^reaction|increases^expression,39848458,Rattus norvegicus
+Tramadol,D014147,27203-92-5,PARP1,142,Tramadol results in increased expression of PARP1 mRNA,increases^expression,39848458,Rattus norvegicus
+Tramadol,D014147,27203-92-5,PDK3,5165,Tramadol results in increased expression of PDK3 mRNA,increases^expression,27317026,Homo sapiens
+Tramadol,D014147,27203-92-5,PDYN,5173,Tramadol results in decreased expression of PDYN mRNA,decreases^expression,17401159,Rattus norvegicus
+Tramadol,D014147,27203-92-5,PRKAA1,5562,[Tiletamine co-treated with Xylazine co-treated with Tramadol] results in increased expression of PRKAA1 mRNA,affects^cotreatment|increases^expression,31276069,Rattus norvegicus
+Tramadol,D014147,27203-92-5,PRKAA2,5563,[Tiletamine co-treated with Xylazine co-treated with Tramadol] results in increased expression of PRKAA2 mRNA,affects^cotreatment|increases^expression,31276069,Rattus norvegicus
+Tramadol,D014147,27203-92-5,SLC2A4,6517,Naloxone inhibits the reaction [Tramadol inhibits the reaction [Streptozocin results in decreased expression of SLC2A4 protein]],decreases^expression|decreases^reaction,11723065,Rattus norvegicus
+Tramadol,D014147,27203-92-5,SLC2A4,6517,Tramadol inhibits the reaction [Streptozocin results in decreased expression of SLC2A4 mRNA],decreases^expression|decreases^reaction,11723065,Rattus norvegicus
+Tramadol,D014147,27203-92-5,SLC2A4,6517,Tramadol inhibits the reaction [Streptozocin results in decreased expression of SLC2A4 protein],decreases^expression|decreases^reaction,11723065,Rattus norvegicus
+Tramadol,D014147,27203-92-5,SLC47A1,55244,Tramadol inhibits the reaction [SLC47A1 protein results in increased uptake of 1-Methyl-4-phenylpyridinium],decreases^reaction|increases^uptake,22419765,Homo sapiens
+Tramadol,D014147,27203-92-5,SLC47A2,146802,Tramadol inhibits the reaction [SLC47A2 protein results in increased uptake of 1-Methyl-4-phenylpyridinium],decreases^reaction|increases^uptake,22419765,Homo sapiens
+Tramadol,D014147,27203-92-5,SOD1,6647,Tramadol deficiency inhibits the reaction [Tramadol results in increased expression of SOD1 mRNA],decreases^reaction|increases^expression,25550769,Rattus norvegicus
+Tramadol,D014147,27203-92-5,SOD1,6647,Tramadol results in decreased expression of SOD1 mRNA,decreases^expression,25550769,Rattus norvegicus
+Tramadol,D014147,27203-92-5,SOD1,6647,Tramadol results in decreased expression of SOD1 protein,decreases^expression,31618080,Rattus norvegicus
+Tramadol,D014147,27203-92-5,SOD2,6648,Tramadol deficiency inhibits the reaction [Tramadol results in increased expression of SOD2 mRNA],decreases^reaction|increases^expression,25550769,Rattus norvegicus
+Tramadol,D014147,27203-92-5,SOD2,6648,Tramadol results in decreased expression of SOD2 mRNA,decreases^expression,25550769,Rattus norvegicus
+Tramadol,D014147,27203-92-5,SPP1,6696,Ethanol promotes the reaction [Tramadol results in increased expression of SPP1 protein],increases^expression|increases^reaction,33645892,Rattus norvegicus
+Tramadol,D014147,27203-92-5,SPP1,6696,Tramadol promotes the reaction [Ethanol results in increased expression of SPP1 protein],increases^expression|increases^reaction,33645892,Rattus norvegicus
+Tramadol,D014147,27203-92-5,SPP1,6696,Tramadol results in increased expression of SPP1 protein,increases^expression,33645892,Rattus norvegicus
+Tramadol,D014147,27203-92-5,TNF,7124,[Acetaminophen co-treated with Tramadol] inhibits the reaction [Freund's Adjuvant results in increased expression of TNF protein],affects^cotreatment|decreases^reaction|increases^expression,17377112,Rattus norvegicus
+Tramadol,D014147,27203-92-5,TNF,7124,Rosmarinic Acid inhibits the reaction [Tramadol results in increased expression of TNF mRNA],decreases^reaction|increases^expression,39848458,Rattus norvegicus
+Tramadol,D014147,27203-92-5,TNF,7124,Rosmarinic Acid inhibits the reaction [Tramadol results in increased expression of TNF protein],decreases^reaction|increases^expression,39848458,Rattus norvegicus
+Tramadol,D014147,27203-92-5,TNF,7124,Tramadol promotes the reaction [Ethanol results in increased expression of TNF protein],increases^expression|increases^reaction,33645892,Rattus norvegicus
+Tramadol,D014147,27203-92-5,TNF,7124,Tramadol results in increased expression of TNF mRNA,increases^expression,39848458,Rattus norvegicus
+Tramadol,D014147,27203-92-5,TNF,7124,Tramadol results in increased expression of TNF protein,increases^expression,31618080|39848458,Rattus norvegicus
+Tramadol,D014147,27203-92-5,TNF,7124,Vitamin E inhibits the reaction [Tramadol results in increased expression of TNF protein],decreases^reaction|increases^expression,31618080,Rattus norvegicus
+Tramadol,D014147,27203-92-5,TNNI3,7137,Ethanol promotes the reaction [Tramadol results in increased expression of TNNI3 protein],increases^expression|increases^reaction,33645892,Rattus norvegicus
+Tramadol,D014147,27203-92-5,TNNI3,7137,Tramadol promotes the reaction [Ethanol results in increased expression of TNNI3 protein],increases^expression|increases^reaction,33645892,Rattus norvegicus
+Tramadol,D014147,27203-92-5,TNNI3,7137,Tramadol results in increased expression of TNNI3 protein,increases^expression,33645892,Rattus norvegicus
+Tramadol,D014147,27203-92-5,VIM,7431,Tramadol promotes the reaction [Ethanol results in increased expression of VIM protein],increases^expression|increases^reaction,33645892,Rattus norvegicus

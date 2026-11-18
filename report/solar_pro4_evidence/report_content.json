@@ -1,0 +1,557 @@
+{
+  "title": "Integrative Chemical–Gene and Chemical–Disease Exploration of Sertraline, Tramadol, and Dextromethorphan in Relation to Serotonin Syndrome",
+  "subtitle": "A reproducible, evidence-limited comparison of CTD chemical–gene and chemical–disease records with a Reactome reference set",
+  "pages": [
+    {
+      "heading": "1. Title and Abstract",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This report presents an integrative, exploratory comparison of three central nervous system-active drugs, sertraline, tramadol, and dextromethorphan, using publicly structured toxicology and pharmacology records. The analysis has two linked parts. First, a Chemical First comparison selects human-only chemical–gene interaction records for each drug from the Comparative Toxicogenomics Database (CTD) and compares the resulting gene sets with a small Reactome reference set of three proteins [1][3]. Second, an Endpoint First comparison starts from serotonin syndrome (MeSH:D020230), classifies the 52 associated chemicals by direct evidence type [2], and links the three pre-selected drugs to their existing chemical–gene records through shared Chemical IDs [5][6]. The Chemical First selection yielded 143, 21, and 59 human-only interaction rows for sertraline, tramadol, and dextromethorphan, corresponding to 109, 9, and 15 unique gene symbols. Pairwise overlaps included CYP2D6 shared by all three drugs, with sertraline and dextromethorphan sharing five genes and sertraline and tramadol sharing two. Only sertraline overlapped the Reactome reference set, matching MAOA and SLC6A4. The endpoint dataset contained 46 marker/mechanism-only, 5 therapeutic-only, and 1 both-category chemical. Direct curated gene–disease evidence for serotonin syndrome was not locally available; a reported zero count is a user observation, not a verified result of this code. All linkage is indirect and mechanistic-review-oriented, not a demonstration of causality, clinical risk, or synergistic toxicity."
+        },
+        {
+          "type": "paragraph",
+          "text": "AI and tool-use disclosure: This final English report was authored by Solar Pro4 through the Upstage API, model solar-pro4-260806, with finish reason stop. Codex prepared the local data inventory, ran read-only verification checks, assembled the DOCX structure, and visually inspected the source figures; Solar did not receive image pixels and did not see the figures directly. The current session performed 117 read-only recomputation and hash checks, all passed, and protected 50 original files. No new analysis data were collected, and the original analyze.py scripts were not rerun this session. External DailyMed label background was verified by actual web retrieval during this session, with UTC records in report/solar_pro4_20261104_01/external_sources.json; it is historical and limited, not presented as current labeling or as proof of interaction synergy. Solar received full source text files, provenance, figure descriptions, and relevant verified original label paragraphs; no figure pixels and no papers listed by raw CTD PMIDs were read."
+        }
+      ]
+    },
+    {
+      "heading": "2. Introduction and Research Questions",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Sertraline, tramadol, and dextromethorphan are often discussed together because they can appear in serotonergic, opioid-related, or cytochrome-mediated contexts, and because serotonin syndrome is a recognized concern for serotonergic drugs [7][8]. This project does not start from a clinical hypothesis about toxicity. Instead, it asks how far structured public records can be compared and linked without claiming disease causation or combination risk."
+        },
+        {
+          "type": "paragraph",
+          "text": "The first question is descriptive: when CTD chemical–gene records are filtered to exact Chemical IDs and human-only organism notation, how many unique gene symbols appear for each drug, and how much do the three gene sets overlap with each other and with a small Reactome reference set [1][3][5]? The second question is integrative: if the analysis starts from serotonin syndrome as a disease endpoint, what direct evidence classifications are present among associated chemicals, and how do the three selected drugs connect to their existing chemical–gene records through shared Chemical IDs [2][6]? The third question is methodological: what can and cannot be concluded from this linkage, given that direct gene–disease evidence, pathway enrichment, statistical testing, and co-administration interaction testing were not performed [5][6]?"
+        },
+        {
+          "type": "paragraph",
+          "text": "These questions fit an exploratory, evidence-limited framing. The report treats shared gene annotations as candidates for mechanistic review rather than as established disease genes, and it keeps chemical–disease evidence, chemical–gene evidence, and pathway reference entries in separate interpretive categories [2][5]."
+        }
+      ]
+    },
+    {
+      "heading": "3. Data Inventory and Evidence Hierarchy",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The project uses eight local data files. Five are core calculation inputs: four CTD exports and one Reactome reference-entity file [1][2][3]. Three are reference-only files: one pathway participating-molecule file with a different pathway identifier in its filename, and two identifier reference transcriptions [4]. The analysis does not treat all files as equivalent evidence. Chemical–gene rows describe recorded interactions between a chemical and a gene or protein [1]. The chemical–disease file describes direct evidence classifications for chemical–disease relationships, but it does not contain a gene column, organism column, or individual PMID list [2]."
+        },
+        {
+          "type": "table",
+          "caption": "Table 1. Local data inventory, role, and evidence limits",
+          "headers": [
+            "File",
+            "Role",
+            "Key limits"
+          ],
+          "rows": [
+            [
+              "CTD sertraline chemical–gene export",
+              "Core input; chemical–gene interactions",
+              "CTD interaction records; references are literature identifiers, not read here; no independent gene–disease evidence [1]"
+            ],
+            [
+              "CTD tramadol chemical–gene export",
+              "Core input; chemical–gene interactions",
+              "Same structure; other substances present but excluded from analysis [1]"
+            ],
+            [
+              "CTD dextromethorphan chemical–gene export",
+              "Core input; chemical–gene interactions",
+              "Same structure; other substances present but excluded from analysis [1]"
+            ],
+            [
+              "CTD serotonin syndrome chemical–disease export",
+              "Core input; disease-linked chemicals",
+              "Direct Evidence classification only; no PMID list, no organism column; Reference Count is a literature count [2]"
+            ],
+            [
+              "Reactome reference-entity file",
+              "Core input; reference protein set",
+              "User-provided download-path record; pathway ID not verifiable from JSON; used only as a reference set [3]"
+            ],
+            [
+              "Pathway participating-molecule file",
+              "Reference only; not a core input",
+              "Filename references a different pathway ID; not used in calculations [4]"
+            ],
+            [
+              "PubChem identifier reference",
+              "Reference only; not used in set comparisons",
+              "Official-page search-index transcription; not a live PUG-REST response [4]"
+            ],
+            [
+              "Disease identifier reference",
+              "Reference only; not gene–disease evidence",
+              "MeSH/MedGen/MONDO/UMLS mapping; not gene–disease evidence [4]"
+            ]
+          ],
+          "source": "data/ inventory; provenance in skill/solar-pro4-report-20261104-01/references/verified-evidence-and-paths.md and references [1]–[4]"
+        },
+        {
+          "type": "paragraph",
+          "text": "Evidence hierarchy matters in this project. Chemical–gene interactions are not assumed to be direct targets or harmful effects [1]. Chemical–disease direct evidence is not assumed to be a gene-level mechanism [2]. Reactome protein entries are used as a reference list for comparison, not as serotonin syndrome disease genes [3]. The three drug selections are defined by exact Chemical IDs and human-only organism notation, not by clinical patient evidence [1][5]."
+        }
+      ]
+    },
+    {
+      "heading": "4. Identifier Provenance and Source Limitations",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Identifier provenance is uneven across the project. The CTD files were provided by the user, and the local provenance record notes the CTD homepage rather than exact export URLs, database release versions, or query dates [1]. The filenames contain date stamps, but those stamps are not treated as confirmed retrieval timestamps. The chemical–disease file uses MeSH:D020230 and provides Reference Count values without a PMID column or organism column [2]. The Reactome file is a user-provided download-path record, and the JSON itself does not contain the pathway identifier needed to confirm membership in the intended pathway [3]."
+        },
+        {
+          "type": "paragraph",
+          "text": "A related file, the pathway participating-molecule file, has a different pathway identifier in its filename and was not used as a core calculation input [4]. This mismatch is reported here because it is a concrete source-limitation example: a file name can suggest a pathway association without the contents confirming it. The project therefore keeps the Reactome reference set separate from any claim about pathway membership [3]."
+        },
+        {
+          "type": "paragraph",
+          "text": "Compound identifiers also come from different systems. PubChem page-index transcriptions record sertraline as CID 68617, tramadol as CID 33741, and dextromethorphan as CID 5360696 [4]. These are reference identifiers, not proof that the PubChem records and the CTD substance concepts are identical in salt form, stereochemistry, or clinical formulation. The same caution applies to Guide to Pharmacology identifiers, which are not interchangeable with PubChem CIDs or CTD Chemical IDs [4]."
+        },
+        {
+          "type": "table",
+          "caption": "Table 2. Identifier systems and their limits",
+          "headers": [
+            "System",
+            "Example in this project",
+            "Limitation"
+          ],
+          "rows": [
+            [
+              "CTD Chemical ID",
+              "D020280, D014147, D003915",
+              "Exact match key for selection; not a clinical formulation identifier [1]"
+            ],
+            [
+              "MeSH disease ID",
+              "D020230",
+              "Disease concept identifier; not a gene–disease evidence file [2]"
+            ],
+            [
+              "PubChem CID",
+              "68617, 33741, 5360696",
+              "Page-index reference transcription; not a live API response; not equated to CTD substance concepts [4]"
+            ],
+            [
+              "UniProt",
+              "P21397, P05091, P31645",
+              "Protein reference entries; used as a comparison set, not disease genes [3]"
+            ],
+            [
+              "Reactome download-path record",
+              "R-HSA-380615 referenceEntities URL",
+              "User-provided record; pathway membership not verifiable from the JSON [3]"
+            ]
+          ],
+          "source": "data/ files and references [1], [3], [4]; identifier notes in skill/solar-pro4-report-20261104-01/references/verified-evidence-and-paths.md"
+        }
+      ]
+    },
+    {
+      "heading": "5. Methods, Exact Filters, Sets, Joins, and What Was Not Tested",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Chemical First method selected CTD rows where Chemical ID exactly matched D020280, D014147, or D003915 and where Organisms was exactly Homo sapiens [1][5]. Rows with multiple organisms, unknown organisms, or other substances were excluded. Gene symbols were taken as raw strings and deduplicated per drug. No HGNC normalization, alias merging, or latest-symbol conversion was applied [5]. The Reactome reference set was built from records with moleculeType equal to Protein and databaseName equal to UniProt, using the single representative name from the name field [3]. Additional geneName strings such as ALDM, HTT, and SERT were not counted as separate genes [3]."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pairwise and three-way intersections were computed as set overlaps [5]. These overlaps include genes shared by all three drugs, so a two-drug overlap is not restricted to genes unique to that pair. The Endpoint First method started from the chemical–disease file, verified 52 rows and 52 unique Chemical IDs for MESH:D020230, and classified Direct Evidence into mutually exclusive categories [2][6]. The three selected drugs were then linked to their existing chemical–gene records by matching Chemical ID [6]. This creates an indirect candidate list, not an independent disease-derived gene list."
+        },
+        {
+          "type": "paragraph",
+          "text": "Several analyses were explicitly not performed [5][6]. There was no network analysis, no pathway enrichment test, no statistical significance testing, no dose–response modeling, and no co-administration interaction testing. Reference Count values are literature counts, not effect sizes, patient numbers, or risk scores [2]. Reexecution hash equality demonstrates computational reproducibility, not independent biological validation [6]. Direct curated gene–disease evidence for serotonin syndrome was not locally available, so the report does not present a verified zero count [2]."
+        }
+      ]
+    },
+    {
+      "heading": "6. Chemical First Counts",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Table 3. Chemical First filtering and unique gene counts",
+          "headers": [
+            "Drug",
+            "All export rows",
+            "Exact target-ID rows",
+            "Selected human-only rows",
+            "Unique gene symbols"
+          ],
+          "rows": [
+            [
+              "Sertraline",
+              "217",
+              "217",
+              "143",
+              "109"
+            ],
+            [
+              "Tramadol",
+              "127",
+              "124",
+              "21",
+              "9"
+            ],
+            [
+              "Dextromethorphan",
+              "209",
+              "200",
+              "59",
+              "15"
+            ]
+          ],
+          "source": "experiment/chemical_first_reactome_20261104_01/drug_summary.csv and verification.json; full exact filenames in references [1] and [5]"
+        },
+        {
+          "type": "paragraph",
+          "text": "Selected interaction records total 223, drug–gene pairs total 133, and the three-drug union is 126 unique genes [5]. These are different units and are not interchangeable. Chemical IDs are D020280, D014147, and D003915 [1]. Reactome matches are MAOA and SLC6A4 for sertraline only; tramadol and dextromethorphan show no overlap with that reference set [3][5]. Excluded related substances are not the target drug [1]. The larger annotation count is not a demonstrated biological or toxicity ranking; the report describes volume and selection differences without asserting why the database differs [1][5]."
+        },
+        {
+          "type": "figure",
+          "figure_id": 1,
+          "caption": "Figure 1. Unique CTD gene symbols by drug after exact Chemical ID and human-only selection. Bars start at zero and show exact record-level unique gene counts: sertraline 109, tramadol 9, dextromethorphan 15. These counts are not patient numbers, effect sizes, or toxicity estimates. Source: experiment/chemical_first_reactome_20261104_01/gene_counts.png."
+        }
+      ]
+    },
+    {
+      "heading": "7. Shared Genes and Reactome Comparison",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Table 4. Gene-set overlaps and Reactome comparison",
+          "headers": [
+            "Comparison",
+            "Shared gene symbols",
+            "Count"
+          ],
+          "rows": [
+            [
+              "Sertraline + Tramadol",
+              "CASP3, CYP2D6",
+              "2"
+            ],
+            [
+              "Sertraline + Dextromethorphan",
+              "CYP2C19, CYP2D6, CYP3A4, KCNH2, TNF",
+              "5"
+            ],
+            [
+              "Tramadol + Dextromethorphan",
+              "CYP2D6",
+              "1"
+            ],
+            [
+              "All three drugs",
+              "CYP2D6",
+              "1"
+            ],
+            [
+              "Sertraline + Reactome reference",
+              "MAOA, SLC6A4",
+              "2"
+            ],
+            [
+              "Tramadol + Reactome reference",
+              "None",
+              "0"
+            ],
+            [
+              "Dextromethorphan + Reactome reference",
+              "None",
+              "0"
+            ]
+          ],
+          "source": "experiment/chemical_first_reactome_20261104_01/overlap_summary.csv and pairwise_shared_genes.csv"
+        },
+        {
+          "type": "figure",
+          "figure_id": 2,
+          "caption": "Figure 2. Shared gene counts between drugs and with the Reactome reference set. Left: inclusive pairwise overlaps and the three-drug shared gene CYP2D6. Right: Reactome reference overlaps, with sertraline matching MAOA and SLC6A4 and the other two drugs showing zero overlap. All axes start at zero, and zero-count categories are explicitly shown. Counts are record-level gene-set overlaps, not evidence of synergistic toxicity. Source: experiment/chemical_first_reactome_20261104_01/common_gene_counts.png."
+        },
+        {
+          "type": "paragraph",
+          "text": "CYP2D6 is the only gene shared by all three drugs, and it also appears in the two-drug overlaps involving tramadol and dextromethorphan [5]. Sertraline and dextromethorphan share the largest pairwise set, with five genes [5]. These overlaps are useful for mechanistic review because they highlight genes that appear in multiple drug records, but they do not establish serotonin syndrome causality or combination toxicity [5]. The Reactome comparison is similarly limited: only sertraline overlaps the three-protein reference set, and that overlap is a set-matching result rather than a disease-mechanism proof [3][5]."
+        }
+      ]
+    },
+    {
+      "heading": "8. Endpoint First Disease Evidence",
+      "blocks": [
+        {
+          "type": "figure",
+          "figure_id": 3,
+          "caption": "Figure 3. Direct evidence classification of chemicals associated with serotonin syndrome. The Korean title translates as direct evidence classification of chemicals related to serotonin syndrome; the y-axis is unique chemical count. Categories are marker/mechanism only 46, therapeutic only 5, and both 1. The baseline is zero. The footer notes the starting disease MESH:D020230, 52 chemicals, mutually exclusive categories, and that the counts do not rank risk. Source: experiment/endpoint_first_20261104_01/disease_evidence_counts.png."
+        },
+        {
+          "type": "table",
+          "caption": "Table 5. Endpoint First direct evidence classification",
+          "headers": [
+            "Direct evidence class",
+            "Unique chemicals",
+            "Notes"
+          ],
+          "rows": [
+            [
+              "marker/mechanism only",
+              "46",
+              "Mutually exclusive class [2]"
+            ],
+            [
+              "therapeutic only",
+              "5",
+              "Mutually exclusive class [2]"
+            ],
+            [
+              "both",
+              "1",
+              "Methysergide; inclusive totals are 47 and 6 with one overlapping chemical [2]"
+            ],
+            [
+              "total",
+              "52",
+              "All rows have a direct evidence value [2]"
+            ]
+          ],
+          "source": "experiment/endpoint_first_20261104_01/evidence_classification.csv and endpoint_chemicals.csv"
+        },
+        {
+          "type": "paragraph",
+          "text": "The endpoint dataset contains 52 chemicals associated with serotonin syndrome, and every row has a direct evidence value [2]. The mutually exclusive classification yields 46 marker/mechanism-only chemicals, 5 therapeutic-only chemicals, and 1 chemical in both categories [2]. Methysergide is the both-category chemical [2]. If inclusive counting is used, marker/mechanism appears in 47 chemicals and therapeutic in 6, with one overlapping chemical [2]. The file does not include Inference Network or Inference Score values, and CAS RN is missing for 10 rows [2]. These blanks are recorded as file-level limitations, not as evidence that the underlying database lacks such information in all exports [2]."
+        }
+      ]
+    },
+    {
+      "heading": "9. Disease-to-Chemical-to-Gene Integration",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Table 6. Target drug disease evidence and linked candidate counts",
+          "headers": [
+            "Drug",
+            "Chemical ID",
+            "Direct evidence",
+            "Reference count",
+            "Linked candidate genes"
+          ],
+          "rows": [
+            [
+              "Sertraline",
+              "D020280",
+              "marker/mechanism",
+              "6",
+              "109"
+            ],
+            [
+              "Tramadol",
+              "D014147",
+              "marker/mechanism",
+              "3",
+              "9"
+            ],
+            [
+              "Dextromethorphan",
+              "D003915",
+              "marker/mechanism",
+              "1",
+              "15"
+            ]
+          ],
+          "source": "experiment/endpoint_first_20261104_01/target_drug_disease_evidence.csv and indirect_mechanism_candidates.csv"
+        },
+        {
+          "type": "paragraph",
+          "text": "The integration step connects serotonin syndrome to the three selected drugs through shared Chemical IDs, then attaches the existing chemical–gene records [2][6]. All three target drugs are classified as marker/mechanism in the chemical–disease file [2]. Their reference counts are 6, 3, and 1, which are literature counts rather than PMID lists [2]. The linked candidate gene counts are 109, 9, and 15, matching the Chemical First unique gene sets because the same underlying drug records are reused [1][5]. The combined indirect candidate table has 133 drug–gene rows and 126 unique genes across the three drugs [5][6]. This linkage is explicitly indirect: it joins a chemical–disease relationship to a chemical–gene relationship, but it does not generate direct gene–disease evidence [2][6]."
+        },
+        {
+          "type": "paragraph",
+          "text": "For the three selected drugs, Chemical ID joins can attach chemical–disease classification and reference counts to the existing chemical–gene interaction, species, and reference identifiers [1][2][6]. Those chemical–gene literature identifiers do not become the missing underlying chemical–disease PMIDs, and they do not make direct gene–disease evidence [2]. Genes were not collected for all 52 endpoint chemicals [2][6]. A combined table can be constructed for selected records, but it cannot establish the missing disease-specific evidence [2]. Because the same CTD material is used on both sides of the join, the match in gene counts is expected and should not be read as independent confirmation [1][5][6]."
+        }
+      ]
+    },
+    {
+      "heading": "10. Cross-Database Relationships and Evidence Differences",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The project links records across databases by identifier rather than by narrative synthesis. The main join key is CTD Chemical ID, which allows a chemical–disease record to be associated with chemical–gene records for the same substance [1][2][6]. This is useful for exploration because it keeps the comparison tied to the same substance concept, but it also means the linkage inherits the limitations of the source files [1][2]. The chemical–disease file does not contain gene symbols, and the chemical–gene files do not contain disease evidence classifications [1][2]. As a result, the integration cannot produce a single table that simultaneously shows disease evidence, gene interaction type, organism, and literature identifiers for every row across all 52 chemicals [2][6]."
+        },
+        {
+          "type": "paragraph",
+          "text": "Evidence types also differ in meaning. A marker/mechanism classification in the chemical–disease file indicates a recorded relationship between a chemical and a disease concept; it is not the same as a gene-level mechanism, and it is not a measure of toxicity magnitude [2]. A chemical–gene interaction may describe binding, expression change, metabolic processing, or modulation of another substance’s reaction [1]. These interaction types are not equivalent to direct drug targets or adverse effects [1]. The Reactome reference set adds a third layer: it is a small protein list used for comparison, not a serotonin syndrome gene set [3]."
+        },
+        {
+          "type": "paragraph",
+          "text": "The practical consequence is that overlap results should be interpreted as candidate signals for further review [5]. Shared genes such as CYP2D6 or the sertraline–Reactome matches MAOA and SLC6A4 are interesting starting points, but they do not by themselves establish that the drugs cause serotonin syndrome, that the overlap reflects a clinically meaningful pathway, or that the combination of these drugs is more dangerous than each alone [5]."
+        }
+      ]
+    },
+    {
+      "heading": "11. Psychiatric Adverse Reactions",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Serotonin syndrome is a recognized concern for serotonergic drugs, and official labeling describes it as a potentially life-threatening condition that may include mental status changes such as agitation, hallucinations, delirium, and coma, along with autonomic and neuromuscular findings [7]. This background is included here as source-supported context, not as a result of the dataset analysis [7]. The current files contain no patient symptoms, diagnoses, doses, concentrations, or clinical outcomes, so the report cannot measure how often such reactions occur or which drug contributes most [1][2]."
+        },
+        {
+          "type": "paragraph",
+          "text": "It is important to distinguish acute drug-related mental status changes from psychiatric diagnoses such as depression or psychosis [7]. Sertraline is an SSRI with psychiatric treatment indications, while serotonin syndrome refers to an acute drug-related syndrome with a different clinical frame [7]. These distinctions matter because the same molecule can appear in both treatment and adverse-event discussions without those meanings being interchangeable [7]. The report also avoids treating the presence of a gene in a CTD record as proof that the gene mediates a psychiatric adverse reaction [1]. For example, CYP2D6 appears in all three drug records, but the dataset does not contain genotype, metabolizer status, metabolite concentrations, or patient-level outcomes [1][5]. Therefore, any discussion of psychiatric adverse reactions remains background and hypothesis-oriented rather than data-measured [1][2]."
+        },
+        {
+          "type": "paragraph",
+          "text": "A future test would need documented clinical context, not just record overlap. That includes how the adverse event was defined, what population was studied, whether exposure and timing were captured, and how confounding co-medications were handled [1][2]. Without such context, the local records can support candidate generation but not clinical measurement [1][2][5]."
+        }
+      ]
+    },
+    {
+      "heading": "12. Individual Variability",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Sertraline labeling notes that sertraline hydrochloride is a CYP2D6 inhibitor and lists dextromethorphan as an example substrate whose exposure may increase [7]. This is included as historical label background, not as a measurement from the present datasets [7]."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tramadol labeling notes that tramadol is extensively metabolized by pathways including CYP2D6 and CYP3A4, that O-desmethyltramadol is a pharmacologically active metabolite whose formation depends on CYP2D6, and that reduced enzyme activity or inhibition may affect parent and metabolite disposition differently [8]. It also notes special-population context for renal impairment, hepatic impairment, and older age [8]. These statements are included as historical label background, not as measurements from the present datasets [8]."
+        },
+        {
+          "type": "paragraph",
+          "text": "The current analysis cannot test individual variability directly [1][5]. There are no genotype data, no metabolizer classifications, no dose or exposure data, no age or organ-function covariates, and no co-medication timing [1][2]. The files also do not distinguish parent drug from metabolite exposure in a way that would support pharmacokinetic conclusions [1]. As a result, the report cannot infer whether a given patient would have higher or lower exposure, whether a metabolite would dominate the effect, or whether a specific combination would be more likely to cause adverse effects [1][2][5]."
+        },
+        {
+          "type": "paragraph",
+          "text": "Several factors could be relevant in future work: CYP2D6 and CYP3A4-related metabolism, transporter activity, parent-versus-metabolite balance, co-medications that inhibit or induce enzymes, liver or kidney function, age, and dose [1][2][8]. These are discussed here as possible review directions, not as confirmed findings [1][2]. The report deliberately avoids inferring a direction of risk from gene names or annotation direction alone [1][5]."
+        }
+      ]
+    },
+    {
+      "heading": "13. Scientific Limitations and Prioritized Future Work",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Table 7. Limitations and prioritized next steps",
+          "headers": [
+            "Limitation",
+            "Impact",
+            "Prioritized next step"
+          ],
+          "rows": [
+            [
+              "No direct gene–disease evidence in local files",
+              "Cannot list serotonin syndrome genes from these data",
+              "Obtain curated gene–disease export or screen with documented date and method [2]"
+            ],
+            [
+              "Chemical–disease file has no PMID list or organism column",
+              "Cannot link literature identifiers or species context",
+              "Retrieve full CTD export with available reference and context fields if present [2]"
+            ],
+            [
+              "Identifier provenance incomplete",
+              "Cannot confirm export dates or DB versions",
+              "Record exact download URLs, query dates, and source versions [1]"
+            ],
+            [
+              "Small Reactome reference set",
+              "Comparison is narrow and not disease-specific",
+              "Use a broader, pathway- or disease-relevant reference with verified membership [3]"
+            ],
+            [
+              "No enrichment, network, or significance testing",
+              "Overlaps are descriptive, not statistical",
+              "Add enrichment and network methods with explicit multiple-testing handling [5][6]"
+            ],
+            [
+              "No dose, exposure, co-administration, or patient data",
+              "Cannot assess combination risk or individual response",
+              "Integrate pharmacokinetic, clinical, and genotype data where ethically and legally appropriate [1][2]"
+            ]
+          ],
+          "source": "Synthesis of skill/solar-pro4-report-20261104-01/references/verified-evidence-and-paths.md and the methods sections of both analysis folders [5][6]"
+        },
+        {
+          "type": "paragraph",
+          "text": "The most important limitation is that direct curated gene–disease evidence for serotonin syndrome was not locally available [2]. The reported zero count is a user observation, not a verified result of this code, so the report does not present it as a confirmed zero [2]. A second major limitation is that the chemical–disease file provides only direct evidence classification and reference counts, without PMID lists or organism information [2]. A third limitation is that the Reactome reference set is small and cannot be verified as pathway-specific from the JSON alone [3]."
+        },
+        {
+          "type": "paragraph",
+          "text": "No STRING analysis, enrichment analysis, statistical significance testing, dose–response modeling, clinical individual-risk assessment, or co-administration synergy testing was performed [5][6]. Future work should prioritize obtaining direct gene–disease evidence with documented provenance, expanding the reference set with verified membership, and adding enrichment or network methods only when the underlying data and question justify them [5][6]. Any combination-toxicity or individual-risk claims would require data that are not present here, so they remain outside the scope of this report [1][2]. For future source documentation, the practical goal is to record available source context rather than to imply that organism or PMID fields can certainly be retrieved from every CTD export [2]."
+        }
+      ]
+    },
+    {
+      "heading": "14. Reproducibility and Data Availability",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Both analyses are reproducible from the local files [5][6]. The Chemical First analysis can be run with its analyze.py script, and the Endpoint First analysis can be run with its own analyze.py script [5][6]. Output directories must be new, because the scripts refuse to overwrite existing results [5][6]. The current session verified 117 read-only checks, all passed, and protected 50 original files, including the four CTD inputs, the Reactome JSON, and the existing analysis outputs [5][6]."
+        },
+        {
+          "type": "code",
+          "text": "python experiment/chemical_first_reactome_20261104_01/analyze.py --output-dir experiment/chemical_first_reactome_solar_recheck_01\npython experiment/endpoint_first_20261104_01/analyze.py --output-dir experiment/endpoint_first_20261104_01/solar_recheck_01"
+        },
+        {
+          "type": "paragraph",
+          "text": "The commands above are instructions for future reproduction, not executions in this report session [5][6]. They use new output directories and never overwrite existing results [5][6]. The verified environment is Python 3.14.7 with matplotlib 3.11.2 [5][6]. The Endpoint First figures use a Windows Malgun font path, C:/Windows/Fonts/malgun.ttf, so the same script may require adjustment on other operating systems [6]. All analysis result CSVs use UTF-8 with BOM and comma separation [5][6]. PNG figures are 300 DPI, with axes starting at zero and exact count labels [5][6]. The reexecution comparison showed identical CSV and PNG outputs across runs, which demonstrates computational reproducibility rather than independent biological validation [6]."
+        },
+        {
+          "type": "paragraph",
+          "text": "Data availability is limited to the local project files [1][2][3][5][6]. The CTD exports, Reactome file, and identifier reference files are stored in the data folder, and the analysis outputs are stored in the experiment folders [1][2][3][5][6]. SHA-256 manifests and current comparison status are explicit in the local manifests and verification files [5][6]. An example raw sertraline chemical–gene file SHA-256 is 9ef20c1bdcd3c5c5a97c054fbfe9637ab54b9551247a0b1a9fdc7aaceab80fc5 [1][5]. Full 50-file hashes and 117 checks are in report/solar_pro4_20261104_01/protected_manifest_before.json and local_validation.json [5][6]. No GitHub submission has been confirmed, and no remote repository address is asserted here [5][6]."
+        }
+      ]
+    },
+    {
+      "heading": "15. Conclusion",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This project shows that a structured, reproducible comparison of three drugs can be built from public chemical–gene and chemical–disease records, but only within clear evidentiary limits [1][2][5][6]. The Chemical First analysis found 109, 9, and 15 unique human-only gene symbols for sertraline, tramadol, and dextromethorphan, with CYP2D6 shared by all three and sertraline overlapping the Reactome reference set at MAOA and SLC6A4 [1][3][5]. The Endpoint First analysis found 52 serotonin syndrome-associated chemicals, classified as 46 marker/mechanism-only, 5 therapeutic-only, and 1 both, with the three selected drugs carrying marker/mechanism evidence and reference counts of 6, 3, and 1 [2][6]."
+        },
+        {
+          "type": "paragraph",
+          "text": "The central conclusion is methodological as much as descriptive [5][6]. Linking chemical–disease and chemical–gene records by Chemical ID creates indirect candidates for mechanistic review, but it does not produce direct gene–disease evidence, independent biological validation, or proof of synergistic toxicity [2][5][6]. Shared genes and reference-set overlaps are useful starting points, not clinical conclusions [1][5]. The report therefore ends with what can be defended: the data inventory, the exact filters, the verified counts, and the explicit limitations [1][2][5][6]. It does not rank toxicity, recommend clinical actions, or claim findings that the data do not support [1][2][5]."
+        }
+      ]
+    },
+    {
+      "heading": "16. References",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "[1] User-provided CTD chemical–gene exports for sertraline (D020280), tramadol (D014147), and dextromethorphan (D003915). Local files: data/CTD_D020280_ixns_20261103222612.csv, data/CTD_D014147_ixns_20261103223143.csv, data/CTD_D003915_ixns_20261103223247.csv. Source: CTD homepage, https://ctdbase.org/. Exact export URLs, database release, and query dates are not recorded in local provenance. These files are core calculation inputs for the Chemical First selection and gene-set comparison."
+        },
+        {
+          "type": "paragraph",
+          "text": "[2] User-provided CTD serotonin syndrome chemical–disease export, MeSH:D020230. Local file: data/CTD_D020230_chemicals_20261103232907.csv. Source: CTD, https://ctdbase.org/. File contains direct evidence classification and reference counts only; no individual PMID list, references column, or organism column. Exact export URL, database release, and query date are not recorded. This file is the core input for the Endpoint First classification and disease-to-chemical linkage."
+        },
+        {
+          "type": "paragraph",
+          "text": "[3] User-provided Reactome reference-entity file and participating-molecule file. Local files: data/referenceEntities.json and data/Participating Molecules [R-HSA-112311].tsv. User-provided download-path record: https://reactome.org/ContentService/data/participants/R-HSA-380615/referenceEntities. Pathway membership cannot be confirmed from the JSON; the TSV filename references a different pathway ID and was not a core calculation input. The JSON-derived protein set is used only as a comparison reference set."
+        },
+        {
+          "type": "paragraph",
+          "text": "[4] Local compound and disease identifier reference transcriptions. Local files: data/pubchem_page_index_reference_20261104_a83f.csv and data/serotonin_syndrome_identifier_reference_20261104_a83f.csv. Recorded 2026-11-04. PubChem entries are official-page search-index transcriptions, not live PUG-REST responses; disease cross-references are MeSH/MedGen/MONDO/UMLS mapping, not gene–disease evidence. Original URLs are contained in the CSV files. These files are reference-only and were not used in the main set comparisons."
+        },
+        {
+          "type": "paragraph",
+          "text": "[5] Chemical First local analysis folder. Local path: experiment/chemical_first_reactome_20261104_01/. Files include analyze.py, README.md, source_manifest.csv, verification.json, full CSVs, and original matplotlib PNGs. Current source hashes were verified in this session. This folder provides the exact filters, selected row counts, unique gene counts, pairwise and three-way overlaps, and Reactome comparison used in the report."
+        },
+        {
+          "type": "paragraph",
+          "text": "[6] Endpoint First local analysis folder. Local path: experiment/endpoint_first_20261104_01/. Files include analyze.py, README.md, input_manifest.csv, verification.json, reexecution_validation.json, original CSVs and PNGs, and the reexecution/ subfolder. Historical rerun file equality was checked this session. This folder provides the disease evidence classification, target drug evidence, indirect candidate table, and reproducibility records used in the report."
+        },
+        {
+          "type": "paragraph",
+          "text": "[7] DailyMed: SERTRALINE HYDROCHLORIDE tablet, film coated. URL: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b063d0e1-ba5d-3485-e053-2a95a90a80c8. Historical label updated September 28, 2020; sections referenced include 5.2 Serotonin Syndrome, 5.4 Activation of Mania or Hypomania, and 7.1 Clinically Significant Drug Interactions. Retrieved during this session; not presented as current labeling. Used only for limited historical label background on serotonin syndrome mental status changes and sertraline CYP2D6 inhibition with dextromethorphan as an example substrate."
+        },
+        {
+          "type": "paragraph",
+          "text": "[8] DailyMed: TRAMADOL HYDROCHLORIDE tablet. URL: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=502297e7-8ecd-3315-e054-00144ff8d46c. Historical label updated May 22, 2015; sections referenced include Clinical Pharmacology, Special Populations, Serotonin Syndrome Risk, and Drug Interactions. Retrieved during this session; not presented as current labeling. Used only for limited historical label background on tramadol metabolism, O-desmethyltramadol, CYP2D6 dependence, and renal, hepatic, and age-related context."
+        }
+      ]
+    }
+  ]
+}

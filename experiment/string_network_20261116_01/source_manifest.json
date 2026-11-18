@@ -1,0 +1,43 @@
+{
+  "source_database": "STRING",
+  "local_input_path": "ORIGINAL_PROJECT\\data\\string_9606_score700_20261116_01\\network_raw.tsv",
+  "input_relative_path": "data\\string_9606_score700_20261116_01\\network_raw.tsv",
+  "input_bytes": 399,
+  "input_sha256": "49ca26108028d1fb4c9034e0ead0874d43f6c9b1a86afda432aa32520c449f43",
+  "local_validation_utc": "2026-11-16T06:47:51.671167+00:00",
+  "retrieval_method": "User reported successful official API download using Windows CMD; no request made by this script",
+  "provided_download_command_url": "https://string-db.org/api/tsv/network?identifiers=MAOA%0DALDH2%0DSLC6A4%0DCYP2D6&species=9606&required_score=700&add_nodes=0&network_type=functional",
+  "reported_query": {
+    "species": 9606,
+    "required_score": 700,
+    "add_nodes": 0,
+    "network_type": "functional",
+    "identifiers": [
+      "ALDH2",
+      "CYP2D6",
+      "MAOA",
+      "SLC6A4"
+    ]
+  },
+  "database_release_version": null,
+  "exact_original_retrieval_timestamp": null,
+  "provenance_limit": "URL and query are download-command/user records, not embedded metadata in the TSV. No archived HTTP headers or version response supplied.",
+  "verified_from_tsv": [
+    "three unique undirected pairs",
+    "four named human STRING IDs",
+    "all combined/channel scores numeric and in [0,1]",
+    "all combined scores >= 0.700",
+    "exact reported pairs and scores"
+  ],
+  "channel_definitions": {
+    "nscore": "neighborhood",
+    "fscore": "gene fusion",
+    "pscore": "phylogenetic co-occurrence",
+    "ascore": "co-expression",
+    "escore": "experimental",
+    "dscore": "database",
+    "tscore": "text mining"
+  },
+  "source_url_for_channel_documentation": "https://string-db.org/help/api/",
+  "interpretation": "STRING functional association scores are not measured binding affinities, disease probabilities, or clinical toxicity risks."
+}

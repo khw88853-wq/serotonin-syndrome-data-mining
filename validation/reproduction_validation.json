@@ -1,0 +1,502 @@
+{
+  "analysis_runs": [
+    {
+      "stage": "chemical_first",
+      "command": [
+        "python",
+        "-B",
+        "experiment/chemical_first_reactome_20261104_01/analyze.py",
+        "--output-dir",
+        "experiment\\final_offline_check\\chemical_first"
+      ],
+      "exit_code": 0,
+      "guard": {
+        "active": true,
+        "blocked_events": []
+      },
+      "stderr_summary": ""
+    },
+    {
+      "stage": "endpoint_first",
+      "command": [
+        "python",
+        "-B",
+        "experiment/endpoint_first_20261104_01/analyze.py",
+        "--output-dir",
+        "experiment\\endpoint_first_20261104_01\\reproduced_final_offline_check"
+      ],
+      "exit_code": 0,
+      "guard": {
+        "active": true,
+        "blocked_events": []
+      },
+      "stderr_summary": ""
+    },
+    {
+      "stage": "ctd_gene_comparison",
+      "command": [
+        "python",
+        "-B",
+        "experiment/final_completion_20261111_01/analyze.py",
+        "--output-dir",
+        "experiment\\final_offline_check\\ctd_gene_comparison"
+      ],
+      "exit_code": 0,
+      "guard": {
+        "active": true,
+        "blocked_events": []
+      },
+      "stderr_summary": ""
+    },
+    {
+      "stage": "string_network",
+      "command": [
+        "python",
+        "-B",
+        "experiment/string_network_20261116_01/analyze.py",
+        "--output-dir",
+        "experiment\\final_offline_check\\string_network"
+      ],
+      "exit_code": 0,
+      "guard": {
+        "active": true,
+        "blocked_events": []
+      },
+      "stderr_summary": ""
+    },
+    {
+      "stage": "cross_database",
+      "command": [
+        "python",
+        "-B",
+        "experiment/cross_database_linking_20261116_01/analyze.py",
+        "--output-dir",
+        "experiment\\final_offline_check\\cross_database"
+      ],
+      "exit_code": 0,
+      "guard": {
+        "active": true,
+        "blocked_events": []
+      },
+      "stderr_summary": ""
+    }
+  ],
+  "all_analyses_executed_successfully": true,
+  "csv_comparisons": [
+    {
+      "stage": "chemical_first",
+      "file": "drug_gene_evidence.csv",
+      "reference_rows": 223,
+      "reproduced_rows": 223,
+      "same_headers": true,
+      "same_ordered_content": true,
+      "same_bytes": true
+    },
+    {
+      "stage": "chemical_first",
+      "file": "drug_genes.csv",
+      "reference_rows": 133,
+      "reproduced_rows": 133,
+      "same_headers": true,
+      "same_ordered_content": true,
+      "same_bytes": true
+    },
+    {
+      "stage": "chemical_first",
+      "file": "drug_summary.csv",
+      "reference_rows": 3,
+      "reproduced_rows": 3,
+      "same_headers": true,
+      "same_ordered_content": true,
+      "same_bytes": true
+    },
+    {
+      "stage": "chemical_first",
+      "file": "overlap_summary.csv",
+      "reference_rows": 7,
+      "reproduced_rows": 7,
+      "same_headers": true,
+      "same_ordered_content": true,
+      "same_bytes": true
+    },
+    {
+      "stage": "chemical_first",
+      "file": "pairwise_shared_genes.csv",
+      "reference_rows": 8,
+      "reproduced_rows": 8,
+      "same_headers": true,
+      "same_ordered_content": true,
+      "same_bytes": true
+    },
+    {
+      "stage": "chemical_first",
+      "file": "reactome_proteins.csv",
+      "reference_rows": 3,
+      "reproduced_rows": 3,
+      "same_headers": true,
+      "same_ordered_content": true,
+      "same_bytes": true
+    },
+    {
+      "stage": "chemical_first",
+      "file": "reactome_shared_genes.csv",
+      "reference_rows": 2,
+      "reproduced_rows": 2,
+      "same_headers": true,
+      "same_ordered_content": true,
+      "same_bytes": true
+    },
+    {
+      "stage": "chemical_first",
+      "file": "three_drug_shared_genes.csv",
+      "reference_rows": 1,
+      "reproduced_rows": 1,
+      "same_headers": true,
+      "same_ordered_content": true,
+      "same_bytes": true
+    },
+    {
+      "stage": "endpoint_first",
+      "file": "chemical_first_endpoint_comparison.csv",
+      "reference_rows": 3,
+      "reproduced_rows": 3,
+      "same_headers": true,
+      "same_ordered_content": true,
+      "same_bytes": true
+    },
+    {
+      "stage": "endpoint_first",
+      "file": "endpoint_chemicals.csv",
+      "reference_rows": 52,
+      "reproduced_rows": 52,
+      "same_headers": true,
+      "same_ordered_content": true,
+      "same_bytes": true
+    },
+    {
+      "stage": "endpoint_first",
+      "file": "evidence_classification.csv",
+      "reference_rows": 3,
+      "reproduced_rows": 3,
+      "same_headers": true,
+      "same_ordered_content": true,
+      "same_bytes": true
+    },
+    {
+      "stage": "endpoint_first",
+      "file": "indirect_mechanism_candidates.csv",
+      "reference_rows": 133,
+      "reproduced_rows": 133,
+      "same_headers": true,
+      "same_ordered_content": true,
+      "same_bytes": true
+    },
+    {
+      "stage": "endpoint_first",
+      "file": "reactome_reference_proteins.csv",
+      "reference_rows": 3,
+      "reproduced_rows": 3,
+      "same_headers": true,
+      "same_ordered_content": true,
+      "same_bytes": true
+    },
+    {
+      "stage": "endpoint_first",
+      "file": "target_drug_disease_evidence.csv",
+      "reference_rows": 3,
+      "reproduced_rows": 3,
+      "same_headers": true,
+      "same_ordered_content": true,
+      "same_bytes": true
+    },
+    {
+      "stage": "endpoint_first",
+      "file": "target_reactome_overlap.csv",
+      "reference_rows": 2,
+      "reproduced_rows": 2,
+      "same_headers": true,
+      "same_ordered_content": true,
+      "same_bytes": true
+    },
+    {
+      "stage": "ctd_gene_comparison",
+      "file": "chemical_disease_categories.csv",
+      "reference_rows": 3,
+      "reproduced_rows": 3,
+      "same_headers": true,
+      "same_ordered_content": true,
+      "same_bytes": true
+    },
+    {
+      "stage": "ctd_gene_comparison",
+      "file": "chemical_endpoint_comparison.csv",
+      "reference_rows": 3,
+      "reproduced_rows": 3,
+      "same_headers": true,
+      "same_ordered_content": true,
+      "same_bytes": true
+    },
+    {
+      "stage": "ctd_gene_comparison",
+      "file": "chemical_endpoint_shared_genes.csv",
+      "reference_rows": 133,
+      "reproduced_rows": 133,
+      "same_headers": true,
+      "same_ordered_content": true,
+      "same_bytes": true
+    },
+    {
+      "stage": "ctd_gene_comparison",
+      "file": "drug_genes.csv",
+      "reference_rows": 133,
+      "reproduced_rows": 133,
+      "same_headers": true,
+      "same_ordered_content": true,
+      "same_bytes": true
+    },
+    {
+      "stage": "ctd_gene_comparison",
+      "file": "drug_shared_genes.csv",
+      "reference_rows": 9,
+      "reproduced_rows": 9,
+      "same_headers": true,
+      "same_ordered_content": true,
+      "same_bytes": true
+    },
+    {
+      "stage": "ctd_gene_comparison",
+      "file": "endpoint_gene_evidence.csv",
+      "reference_rows": 13865,
+      "reproduced_rows": 13865,
+      "same_headers": true,
+      "same_ordered_content": true,
+      "same_bytes": true
+    },
+    {
+      "stage": "ctd_gene_comparison",
+      "file": "endpoint_unique_genes.csv",
+      "reference_rows": 13865,
+      "reproduced_rows": 13865,
+      "same_headers": true,
+      "same_ordered_content": true,
+      "same_bytes": true
+    },
+    {
+      "stage": "string_network",
+      "file": "interactions.csv",
+      "reference_rows": 3,
+      "reproduced_rows": 3,
+      "same_headers": true,
+      "same_ordered_content": true,
+      "same_bytes": true
+    },
+    {
+      "stage": "string_network",
+      "file": "proteins.csv",
+      "reference_rows": 4,
+      "reproduced_rows": 4,
+      "same_headers": true,
+      "same_ordered_content": true,
+      "same_bytes": true
+    },
+    {
+      "stage": "cross_database",
+      "file": "gene_evidence_matrix.csv",
+      "reference_rows": 4,
+      "reproduced_rows": 4,
+      "same_headers": true,
+      "same_ordered_content": true,
+      "same_bytes": true
+    },
+    {
+      "stage": "cross_database",
+      "file": "identifier_links.csv",
+      "reference_rows": 4,
+      "reproduced_rows": 4,
+      "same_headers": true,
+      "same_ordered_content": true,
+      "same_bytes": true
+    },
+    {
+      "stage": "cross_database",
+      "file": "network_edges.csv",
+      "reference_rows": 18,
+      "reproduced_rows": 18,
+      "same_headers": true,
+      "same_ordered_content": true,
+      "same_bytes": true
+    },
+    {
+      "stage": "cross_database",
+      "file": "relation_evidence.csv",
+      "reference_rows": 68,
+      "reproduced_rows": 68,
+      "same_headers": true,
+      "same_ordered_content": true,
+      "same_bytes": true
+    }
+  ],
+  "all_compared_csv_content_equal": true,
+  "png_comparisons": [
+    {
+      "stage": "chemical_first",
+      "file": "common_gene_counts.png",
+      "valid_png": true,
+      "size": [
+        3900,
+        1650
+      ],
+      "same_pixels": true,
+      "same_bytes": true,
+      "difference_note": "Identical"
+    },
+    {
+      "stage": "chemical_first",
+      "file": "gene_counts.png",
+      "valid_png": true,
+      "size": [
+        2700,
+        1500
+      ],
+      "same_pixels": true,
+      "same_bytes": true,
+      "difference_note": "Identical"
+    },
+    {
+      "stage": "endpoint_first",
+      "file": "disease_evidence_counts.png",
+      "valid_png": true,
+      "size": [
+        3000,
+        1800
+      ],
+      "same_pixels": true,
+      "same_bytes": true,
+      "difference_note": "Identical"
+    },
+    {
+      "stage": "endpoint_first",
+      "file": "drug_gene_counts.png",
+      "valid_png": true,
+      "size": [
+        3000,
+        1800
+      ],
+      "same_pixels": true,
+      "same_bytes": true,
+      "difference_note": "Identical"
+    },
+    {
+      "stage": "ctd_gene_comparison",
+      "file": "chemical_first_gene_counts.png",
+      "valid_png": true,
+      "size": [
+        2000,
+        1000
+      ],
+      "same_pixels": true,
+      "same_bytes": true,
+      "difference_note": "Identical"
+    },
+    {
+      "stage": "ctd_gene_comparison",
+      "file": "common_gene_counts.png",
+      "valid_png": true,
+      "size": [
+        2000,
+        1000
+      ],
+      "same_pixels": true,
+      "same_bytes": true,
+      "difference_note": "Identical"
+    },
+    {
+      "stage": "ctd_gene_comparison",
+      "file": "disease_evidence_counts_english.png",
+      "valid_png": true,
+      "size": [
+        2000,
+        1000
+      ],
+      "same_pixels": true,
+      "same_bytes": true,
+      "difference_note": "Identical"
+    },
+    {
+      "stage": "ctd_gene_comparison",
+      "file": "endpoint_evidence_counts.png",
+      "valid_png": true,
+      "size": [
+        2000,
+        1000
+      ],
+      "same_pixels": true,
+      "same_bytes": true,
+      "difference_note": "Identical"
+    },
+    {
+      "stage": "ctd_gene_comparison",
+      "file": "endpoint_overlap_counts.png",
+      "valid_png": true,
+      "size": [
+        2000,
+        1000
+      ],
+      "same_pixels": true,
+      "same_bytes": true,
+      "difference_note": "Identical"
+    },
+    {
+      "stage": "string_network",
+      "file": "string_network.png",
+      "valid_png": true,
+      "size": [
+        3000,
+        2400
+      ],
+      "same_pixels": true,
+      "same_bytes": true,
+      "difference_note": "Identical"
+    },
+    {
+      "stage": "cross_database",
+      "file": "gene_evidence_matrix.png",
+      "valid_png": true,
+      "size": [
+        3900,
+        1740
+      ],
+      "same_pixels": true,
+      "same_bytes": true,
+      "difference_note": "Identical"
+    },
+    {
+      "stage": "cross_database",
+      "file": "integrated_network.png",
+      "valid_png": true,
+      "size": [
+        4500,
+        3000
+      ],
+      "same_pixels": true,
+      "same_bytes": true,
+      "difference_note": "Identical"
+    }
+  ],
+  "all_compared_png_bytes_equal": true,
+  "all_compared_png_pixels_equal": true,
+  "all_guard_hooks_active": true,
+  "blocked_operations": [],
+  "prepared_reference_files_unchanged": true,
+  "changed_files": [],
+  "python": "3.14.7",
+  "packages": {
+    "matplotlib": "3.11.2",
+    "numpy": "2.5.3",
+    "Pillow": "12.3.0"
+  },
+  "reproduction_mode": "Packaged-reference-assisted offline rerun; the shipped STRING CSVs and CTD validation JSON remain explicit dependencies.",
+  "reactome_independently_revalidated": false,
+  "raw_only_full_pipeline_claimed": false,
+  "note": "Run timestamps, output paths and source-manifest hashes can differ. The commands never overwrite shipped reference results."
+}

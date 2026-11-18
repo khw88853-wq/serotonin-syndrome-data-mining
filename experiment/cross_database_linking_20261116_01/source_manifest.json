@@ -1,0 +1,61 @@
+{
+  "local_run_utc": "2026-11-16T06:59:06.466458+00:00",
+  "network_or_API_calls": 0,
+  "inputs": [
+    {
+      "path": "data\\CTD_D020280_ixns_20261103222612.csv",
+      "bytes": 36688,
+      "sha256": "9ef20c1bdcd3c5c5a97c054fbfe9637ab54b9551247a0b1a9fdc7aaceab80fc5"
+    },
+    {
+      "path": "data\\CTD_D014147_ixns_20261103223143.csv",
+      "bytes": 22241,
+      "sha256": "0aaf85410480fa2a8ece81ea78baf122ff3e16340717fac1adef8952aeb4f07c"
+    },
+    {
+      "path": "data\\CTD_D003915_ixns_20261103223247.csv",
+      "bytes": 43659,
+      "sha256": "249c5e2b749d19bb41f7191680c17a8c76c40b032f9415d57a346997e5df5b56"
+    },
+    {
+      "path": "data\\CTD_D020230_chemicals_20261103232907.csv",
+      "bytes": 4462,
+      "sha256": "a6cdc7c0bb1945cb7c2d926c67522d35441eb1f575db29daebe0dd8ed03bfa6b"
+    },
+    {
+      "path": "data\\CTD_D020230_genes_20261110223909.csv",
+      "bytes": 1136257,
+      "sha256": "8320b925b56a95c14e0310ff45d83d4a037ebc3fb1b17f24a1e50068d6204c37"
+    },
+    {
+      "path": "data\\referenceEntities.json",
+      "bytes": 33970,
+      "sha256": "f378b78b6c4b9abac7ecd03414fa0809e07e8972307ea6d8fcf3ced3ec386f3c"
+    },
+    {
+      "path": "data\\string_9606_score700_20261116_01\\network_raw.tsv",
+      "bytes": 399,
+      "sha256": "49ca26108028d1fb4c9034e0ead0874d43f6c9b1a86afda432aa32520c449f43"
+    },
+    {
+      "path": "experiment\\string_network_20261116_01\\interactions.csv",
+      "bytes": 471,
+      "sha256": "46e43315f81188d14ef8c325995596ee4b128d100210199a29f9a8176a8479c3"
+    },
+    {
+      "path": "experiment\\string_network_20261116_01\\proteins.csv",
+      "bytes": 197,
+      "sha256": "1061a5f717487dc7ecf551c7fa760ded3159c53e8016875b5e8bcc446f4d647c"
+    },
+    {
+      "path": "experiment\\final_completion_20261111_01\\final_results\\validation.json",
+      "bytes": 2527,
+      "sha256": "ba450bd60f7a927ee5ba86a28a21c0ffb97e08d9788722a1225d499bd3074541"
+    }
+  ],
+  "ctd_original_release_and_retrieval_time": "not independently recorded",
+  "reactome": "prior official-web verification recorded separately; no local official response snapshot",
+  "string": "user downloaded official API TSV; validated against local processed CSV; version/retrieval time not supplied",
+  "score_rule": "CTD Inference Score and STRING combined score are separate columns and never summed",
+  "source_locator_rule": "CSV/TSV line numbers count header as line 1; JSON index is zero-based"
+}

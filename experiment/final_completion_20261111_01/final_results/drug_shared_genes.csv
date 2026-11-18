@@ -1,0 +1,10 @@
+﻿comparison,gene_symbol,endpoint_inferred,endpoint_direct
+Sertraline & Tramadol,CASP3,True,False
+Sertraline & Tramadol,CYP2D6,True,False
+Sertraline & Dextromethorphan,CYP2C19,True,False
+Sertraline & Dextromethorphan,CYP2D6,True,False
+Sertraline & Dextromethorphan,CYP3A4,True,False
+Sertraline & Dextromethorphan,KCNH2,True,False
+Sertraline & Dextromethorphan,TNF,True,False
+Tramadol & Dextromethorphan,CYP2D6,True,False
+All three drugs,CYP2D6,True,False
